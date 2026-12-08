@@ -16,7 +16,7 @@
   const stamp=s=>new Date(s).toLocaleString('pt-BR',{timeZone:'America/Sao_Paulo'})+' (Brasília)';
   const old=(s,days)=>!s||Date.now()-Date.parse(s)>days*86400000;
   const fmt=(v,d=4)=>Number(v).toLocaleString('pt-BR',{maximumFractionDigits:d});
-  fetch('data/official.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(data=>{
+  fetch('https://raw.githubusercontent.com/mattosrj/projeto-renda-futura/main/data/official.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error();return r.json()}).catch(()=>fetch('data/official.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error();return r.json()})).then(data=>{
     panel.textContent='';
     if(form){
       const refs=mode==='cdb'?[['cdi','rate','CDI anual']]:[['selic','selic','Meta Selic anual'],['tr','tr','TR mensal de referência']];
