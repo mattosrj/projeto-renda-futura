@@ -1,0 +1,30 @@
+{
+  "quotes": {
+    "GARE11": {
+      "price": 7.99,
+      "reference": "2026-12-07",
+      "fetched_at": "2026-12-08T22:02:03.469230+00:00",
+      "source": "Bolsai / B3"
+    },
+    "MXRF11": {
+      "price": 8.75,
+      "reference": "2026-12-07",
+      "fetched_at": "2026-12-08T22:02:03.645544+00:00",
+      "source": "Bolsai / B3"
+    },
+    "HGLG11": {
+      "price": 142.0,
+      "reference": "2026-12-07",
+      "fetched_at": "2026-12-08T22:02:04.269795+00:00",
+      "source": "Bolsai / B3"
+    },
+    "KNRI11": {
+      "price": 150.15,
+      "reference": "2026-12-07",
+      "fetched_at": "2026-12-08T22:02:04.473429+00:00",
+      "source": "Bolsai / B3"
+    }
+  },
+  "last_attempt": "2026-12-08T22:02:04.473453+00:00",
+  "errors": []
+}
