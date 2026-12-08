@@ -25,3 +25,10 @@ body .cta.primary,.projection-primary{background:linear-gradient(120deg,#f5d58e,
 @media(max-width:500px){.projection-page .fields,.projection-page .cards{grid-template-columns:repeat(2,minmax(0,1fr))}.projection-page .card{min-width:0}}
 @media(prefers-reduced-motion:reduce){.portalgrid .feature{transition:none;transform:none!important}}
 @media print{.projection-page{background:#fff;color:#111}.projection-page section,.projection-page .card{background:#fff;color:#111;border-color:#aaa;break-inside:avoid}.projection-page .card strong,.projection-page a,.projection-page .projection-note,.projection-page label,.projection-page .card small{color:#333}.projection-page input,.projection-page select{color:#111;background:#fff;border-color:#aaa}.projection-page .projection-actions,.projection-page .otherlinks{display:none}.projection-page .scroll{max-height:none;overflow:visible}.projection-page table{white-space:normal}.projection-page th,.projection-page tr:nth-child(even){background:#eee;color:#111}.projection-page #projection-chart{background:#192433;print-color-adjust:exact}.projection-page #projection-result section:last-child{break-inside:auto}}
+
+/* Ajuda contextual dos simuladores */
+.field-help{display:inline-flex;align-items:center;justify-content:center;width:17px;height:17px;margin-left:6px;border:1px solid var(--gold);border-radius:50%;color:var(--gold);font:700 11px/1 system-ui,sans-serif;vertical-align:middle;cursor:help;user-select:none}
+.field-help:hover,.field-help:focus-visible{background:var(--gold);color:var(--bg);outline:2px solid var(--gold);outline-offset:2px}
+.field-tooltip{position:fixed;z-index:1000;width:max-content;max-width:min(300px,calc(100vw - 16px));padding:10px 13px;border:1px solid var(--border);border-left:2px solid var(--gold);border-radius:7px;background:#202a38;color:#eaf0f8;box-shadow:0 6px 20px #0006;font:13px/1.5 system-ui,sans-serif;overflow-wrap:break-word}
+.field-tooltip[hidden]{display:none!important}
+@media print{.field-tooltip,.field-help{display:none!important}}
