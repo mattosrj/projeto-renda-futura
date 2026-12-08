@@ -1,0 +1,35 @@
+name: Atualizar dados oficiais
+on:
+  schedule:
+    - cron: '15 23 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: dados-oficiais
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Consultar Banco Central e CVM
+        id: collect
+        continue-on-error: true
+        run: python3 scripts/update_official.py
+      - name: Guardar cache e preservar dados anteriores
+        run: |
+          test -s data/official.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/official.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: atualiza cache de dados oficiais"
+            git push origin HEAD:main
+          fi
+      - name: Sinalizar falha parcial
+        if: steps.collect.outcome == 'failure'
+        run: exit 1
