@@ -32,3 +32,8 @@ body .cta.primary,.projection-primary{background:linear-gradient(120deg,#f5d58e,
 .field-tooltip{position:fixed;z-index:1000;width:max-content;max-width:min(300px,calc(100vw - 16px));padding:10px 13px;border:1px solid var(--border);border-left:2px solid var(--gold);border-radius:7px;background:#202a38;color:#eaf0f8;box-shadow:0 6px 20px #0006;font:13px/1.5 system-ui,sans-serif;overflow-wrap:break-word}
 .field-tooltip[hidden]{display:none!important}
 @media print{.field-tooltip,.field-help{display:none!important}}
+
+/* Crédito institucional do Projeto Renda Futura */
+.developer-credit{margin:14px 0 0;padding-top:12px;border-top:1px solid var(--border);text-align:center;font-size:12px;line-height:1.6;color:var(--muted)}
+.developer-credit a{color:var(--gold);font-weight:650;text-decoration:none}
+.developer-credit a:hover,.developer-credit a:focus-visible{text-decoration:underline}
