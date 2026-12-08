@@ -1,0 +1,68 @@
+{
+  "bcb": {
+    "selic": {
+      "value": 13.75,
+      "reference": "2026-12-08",
+      "unit": "% a.a.",
+      "source": "Banco Central do Brasil (SGS)",
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados/ultimos/10?formato=json",
+      "fetched_at": "2026-12-08T02:13:40.068441+00:00"
+    },
+    "cdi": {
+      "value": 13.65,
+      "reference": "2026-12-04",
+      "unit": "% a.a.",
+      "source": "Banco Central do Brasil (SGS)",
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4389/dados/ultimos/10?formato=json",
+      "fetched_at": "2026-12-08T02:13:40.723601+00:00"
+    },
+    "tr": {
+      "value": 0.1098,
+      "reference": "2026-12-04",
+      "unit": "% a.m.",
+      "source": "Banco Central do Brasil (SGS)",
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.226/dados/ultimos/10?formato=json",
+      "fetched_at": "2026-12-08T02:13:41.467458+00:00"
+    }
+  },
+  "cvm": {
+    "HGLG11": {
+      "book_value": 165.02474631029,
+      "net_assets": 7656899371.48,
+      "reference": "2026-10-01",
+      "version": 1,
+      "source": "CVM - Informe Mensal Estruturado",
+      "url": "https://dados.cvm.gov.br/dados/FII/DOC/INF_MENSAL/DADOS/inf_mensal_fii_2026.zip",
+      "fetched_at": "2026-12-08T02:13:41.770552+00:00"
+    },
+    "KNRI11": {
+      "book_value": 163.177960471417,
+      "net_assets": 4602278866.5,
+      "reference": "2026-10-01",
+      "version": 1,
+      "source": "CVM - Informe Mensal Estruturado",
+      "url": "https://dados.cvm.gov.br/dados/FII/DOC/INF_MENSAL/DADOS/inf_mensal_fii_2026.zip",
+      "fetched_at": "2026-12-08T02:13:41.770910+00:00"
+    },
+    "GARE11": {
+      "book_value": 9.00249757,
+      "net_assets": 2603400205.38,
+      "reference": "2026-10-01",
+      "version": 1,
+      "source": "CVM - Informe Mensal Estruturado",
+      "url": "https://dados.cvm.gov.br/dados/FII/DOC/INF_MENSAL/DADOS/inf_mensal_fii_2026.zip",
+      "fetched_at": "2026-12-08T02:13:41.791161+00:00"
+    },
+    "MXRF11": {
+      "book_value": 9.163862,
+      "net_assets": 5197799914.65,
+      "reference": "2026-10-01",
+      "version": 2,
+      "source": "CVM - Informe Mensal Estruturado",
+      "url": "https://dados.cvm.gov.br/dados/FII/DOC/INF_MENSAL/DADOS/inf_mensal_fii_2026.zip",
+      "fetched_at": "2026-12-08T02:13:41.832847+00:00"
+    }
+  },
+  "last_attempt": "2026-12-08T02:13:41.833772+00:00",
+  "errors": []
+}
