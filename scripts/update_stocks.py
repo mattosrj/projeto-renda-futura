@@ -60,7 +60,24 @@ def get(path, key):
         raise ValueError("resposta excessiva")
     return json.loads(raw), int(remaining) if remaining is not None else None
 
+def catalog_codes():
+    catalog = json.loads((ROOT / "stocks-catalog.json").read_text(encoding="utf-8"))
+    codes = [x["code"] for x in catalog]
+    if not 1 <= len(codes) <= 30 or len(set(codes)) != len(codes):
+        raise ValueError("catálogo vazio, duplicado ou acima do limite")
+    invalid = [c for c in codes if not valid_ticker(c)]
+    if invalid:
+        raise ValueError("códigos inválidos: " + ", ".join(invalid))
+    return codes
+
+def valid_ticker(code):
+    return isinstance(code, str) and re.fullmatch(r"[A-Z][A-Z0-9]{3}(?:[3-6]|11)", code) is not None
+
 def self_test():
+    assert all(valid_ticker(c) for c in ("B3SA3", "PETR4", "TAEE11", "AXIA3"))
+    assert not any(valid_ticker(c) for c in ("B3SA", "12343", "PETR4F", "PETR99", "../X3"))
+    codes = catalog_codes()
+    print(f"Catálogo validado: {len(codes)} ativos.")
     today = date(2026, 1, 6)
     assert quote({"ticker":"TEST3","close":10,"trade_date":"2026-01-05"}, "TEST3", today)["price"] == 10
     p = {"ticker":"TEST3","queried_ticker":"TEST3","reference_date":"2025-09-30","dividend_payout":40,"pl":8,"pvp":1.2}
@@ -81,10 +98,7 @@ def main():
     if not key:
         print("Secret ausente", file=sys.stderr)
         return 1
-    catalog = json.loads((ROOT / "stocks-catalog.json").read_text(encoding="utf-8"))
-    codes = list(dict.fromkeys(x["code"] for x in catalog))
-    if not 1 <= len(codes) <= 30 or any(not re.fullmatch(r"[A-Z]{4}(?:[3-6]|11)", c) for c in codes):
-        raise ValueError("catálogo inválido")
+    codes = catalog_codes()
     cache = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {"quotes": {}, "fundamentals": {}}
     errors = []
     today = datetime.now(ZoneInfo("America/Sao_Paulo")).date()
