@@ -1,0 +1,42 @@
+{
+  "estimates": {
+    "GARE11": {
+      "monthly_estimate": 0.08,
+      "dy_12m_pct": 12.53,
+      "basis_price": 7.95,
+      "reference": "2026-10-01",
+      "fetched_at": "2026-12-09T04:00:57.098965+00:00",
+      "source": "Bolsai - fundamentos de FII",
+      "method": "dy_12m_average"
+    },
+    "MXRF11": {
+      "monthly_estimate": 0.1,
+      "dy_12m_pct": 13.57,
+      "basis_price": 8.73,
+      "reference": "2026-10-01",
+      "fetched_at": "2026-12-09T04:00:57.348655+00:00",
+      "source": "Bolsai - fundamentos de FII",
+      "method": "dy_12m_average"
+    },
+    "HGLG11": {
+      "monthly_estimate": 1.13,
+      "dy_12m_pct": 9.57,
+      "basis_price": 141.6,
+      "reference": "2026-10-01",
+      "fetched_at": "2026-12-09T04:00:58.096424+00:00",
+      "source": "Bolsai - fundamentos de FII",
+      "method": "dy_12m_average"
+    },
+    "KNRI11": {
+      "monthly_estimate": 1.12,
+      "dy_12m_pct": 9.04,
+      "basis_price": 148.3,
+      "reference": "2026-10-01",
+      "fetched_at": "2026-12-09T04:00:58.886329+00:00",
+      "source": "Bolsai - fundamentos de FII",
+      "method": "dy_12m_average"
+    }
+  },
+  "last_attempt": "2026-12-09T04:00:58.886344+00:00",
+  "errors": []
+}
