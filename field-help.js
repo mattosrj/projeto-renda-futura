@@ -9,7 +9,7 @@
   "Categoria para seleção": "Filtra os fundos disponíveis para escolha por categoria, sem alterar o aporte ou os cálculos.",
   "Fundo": "Escolha o FII a simular. A cotação de fechamento é preenchida automaticamente quando disponível. Em Personalizado, informe suas próprias premissas.",
   "Preço de mercado da cota (R$)": "Preço de negociação de uma cota, utilizado para calcular quantas cotas podem ser compradas. A referência de fechamento vem da Bolsai/B3 e pode ser editada. Não confunda com o valor patrimonial da CVM.",
-  "Rendimento mensal por cota (R$)": "Valor mensal em reais que cada cota distribuiria neste cenário. Informe uma referência confiável; os rendimentos podem variar e não são garantidos.",
+  "Rendimento mensal por cota (R$)": "Valor mensal em reais que cada cota distribuiria neste cenário. Quando disponível, o campo usa uma média mensal estimada pelo DY dos últimos 12 meses da Bolsai. Não é o último pagamento. Você pode alterar o valor; rendimentos futuros não são garantidos.",
   "Cotas iniciais": "Quantidade de cotas do fundo que você já possui no início da projeção. Informe zero se ainda não investiu nele.",
   "Peso do aporte": "Peso relativo deste fundo na divisão do aporte mensal da carteira. Pesos iguais dividem o aporte igualmente; pesos maiores recebem uma parcela maior.",
   "Prazo (meses)": "Número de meses durante os quais o investimento será projetado. Por exemplo, 120 meses correspondem a 10 anos.",
