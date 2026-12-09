@@ -42,7 +42,7 @@ def safe_download(url, limit):
         raise ValueError("limite de tamanho excedido")
     return blob
 
-def read_index(blob, year, today):
+def read_index(blob, year, today, inventory=None):
     results = []
     start = today - timedelta(days=366)
     with zipfile.ZipFile(io.BytesIO(blob)) as z:
@@ -64,13 +64,23 @@ def read_index(blob, year, today):
         ticker = by_cnpj.get(re.sub(r"\D", "", row.get("CNPJ_Companhia") or ""))
         if not ticker:
             continue
-        # Apenas categorias explícitas: não presumir que um comunicado genérico seja provento.
         category = normalized(row.get("Categoria"))
         kind = normalized(row.get("Tipo"))
         subject = normalized(row.get("Assunto"))
-        if not ("relatorio proventos" in category or "relatorio de proventos" in category
-                or ("aviso aos acionistas" in category
-                    and any(x in kind + " " + subject for x in ("dividendo", "provento", "juros sobre capital")))):
+        explicit = any(x in " ".join((category, kind, subject)) for x in (
+            "provento", "dividendo", "juros sobre capital", "remuneracao aos acionistas"))
+        notice = "aviso aos acionistas" in category or "aviso aos acionistas" in kind
+        if inventory is not None:
+            try:
+                delivered = date.fromisoformat(row["Data_Entrega"][:10])
+                if start <= delivered <= today:
+                    counts = inventory.setdefault(ticker, {})
+                    label = row.get("Categoria") or "(sem categoria)"
+                    counts[label] = counts.get(label, 0) + 1
+            except (ValueError, TypeError, KeyError):
+                pass
+        # Avisos genéricos são apenas candidatos à inspeção; nunca eventos confirmados.
+        if not (explicit or notice):
             continue
         try:
             delivery = date.fromisoformat(row["Data_Entrega"][:10])
@@ -86,6 +96,8 @@ def read_index(blob, year, today):
         results.append({"ticker_reference": ticker, "issuer_cnpj": ISSUERS[ticker],
                         "delivered_on": delivery.isoformat(), "protocol": protocol,
                         "version": version, "category": row["Categoria"], "url": url,
+                        "explicit_proventos": explicit, "document_type": row.get("Tipo", ""),
+                        "subject": row.get("Assunto", ""),
                         "index_year": year})
     return results
 
@@ -133,31 +145,36 @@ def self_test():
     writer.writerow({**row, "Protocolo_Entrega": "teste-2", "Link_Download": "https://example.org"})
     writer.writerow({**row, "Protocolo_Entrega": "teste-3", "Data_Entrega": "2027-01-01"})
     writer.writerow({**row, "Protocolo_Entrega": "teste-4", "Categoria": "Fato Relevante"})
+    writer.writerow({**row, "CNPJ_Companhia": "00.000.000/0001-91", "Protocolo_Entrega": "teste-5", "Categoria": "Aviso aos Acionistas"})
     blob = io.BytesIO()
     with zipfile.ZipFile(blob, "w") as z:
         z.writestr("ipe_cia_aberta_2026.csv", target.getvalue())
     rows = dedup(read_index(blob.getvalue(), 2026, today))
-    assert len(rows) == 1 and rows[0]["version"] == 2 and rows[0]["ticker_reference"] == "PETR4"
+    assert len(rows) == 2
+    assert any(r["version"] == 2 and r["ticker_reference"] == "PETR4" and r["explicit_proventos"] for r in rows)
+    assert any(r["ticker_reference"] == "BBAS3" and not r["explicit_proventos"] for r in rows)
     print("Testes de seleção, versão, data e domínio: OK")
 
 def main():
     today = datetime.now(ZoneInfo("America/Sao_Paulo")).date()
-    rows, errors = [], []
+    rows, errors, inventory = [], [], {}
     for year in (today.year - 1, today.year):
         try:
-            rows.extend(read_index(safe_download(f"{BASE}ipe_cia_aberta_{year}.zip", 50_000_000), year, today))
+            rows.extend(read_index(safe_download(f"{BASE}ipe_cia_aberta_{year}.zip", 50_000_000), year, today, inventory))
         except Exception as exc:
             errors.append(f"IPE {year}: {type(exc).__name__}: {exc}")
     rows = dedup(rows)
     diagnostics = {}
     for ticker in ISSUERS:
         candidates = [r for r in rows if r["ticker_reference"] == ticker]
+        candidates.sort(key=lambda r: (r["explicit_proventos"], r["delivered_on"]), reverse=True)
+        print(f"{ticker}: categorias no índice: {json.dumps(inventory.get(ticker, {}), ensure_ascii=False)}")
         print(f"{ticker}: {len(candidates)} documentos candidatos (não são pagamentos)")
         if not candidates:
             errors.append(f"{ticker}: nenhum documento encontrado")
             continue
-        # Apenas dois documentos por empresa para validar o formato com carga mínima.
-        for r in candidates[:2]:
+        # Até cinco documentos por empresa para validar o formato com carga mínima.
+        for r in candidates[:5]:
             key = r["protocol"]
             try:
                 diagnostics[key] = diagnose_pdf(r)
@@ -169,8 +186,10 @@ def main():
     report = {"status": "pilot_unvalidated", "source": DATASET,
               "license": "ODbL 1.0", "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
               "note": "Índice de documentos da CVM; não representa eventos financeiros nem histórico completo de pagamentos.",
-              "as_of": today.isoformat(), "documents": rows, "diagnostics": diagnostics, "errors": errors}
+              "as_of": today.isoformat(), "documents": rows, "diagnostics": diagnostics, "category_inventory": inventory, "errors": errors}
     (OUT / "cvm-proventos-piloto.json").write_text(json.dumps(report, ensure_ascii=False, indent=2)+"\n", encoding="utf-8")
+    for error in errors:
+        print(error, file=sys.stderr)
     return int(bool(errors))
 
 if __name__ == "__main__":
