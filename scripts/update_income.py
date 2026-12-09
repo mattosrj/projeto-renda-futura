@@ -1,4 +1,4 @@
-"""Cache de premissas de rendimento mensal estimadas pelo DY 12m."""
+"""Cache de premissas de renda e dados patrimoniais informados pela Bolsai."""
 import json
 import math
 import os
@@ -42,6 +42,19 @@ def estimate(payload, ticker, today):
             "fetched_at": now(), "source": "Bolsai - fundamentos de FII",
             "method": "dy_12m_average"}
 
+def patrimonial(payload, ticker, today):
+    if payload.get("ticker") != ticker:
+        raise ValueError("ticker divergente")
+    vp, pl = payload.get("book_value_per_share"), payload.get("net_asset_value")
+    if not valid_number(vp, 0.01, 1000000) or not valid_number(pl, 0.01, 1e15):
+        raise ValueError("dados patrimoniais indisponíveis")
+    ref = date.fromisoformat(payload["reference_date"])
+    if ref > today:
+        raise ValueError("data futura")
+    return {"book_value": vp, "net_assets": pl,
+            "reference": ref.isoformat(), "fetched_at": now(),
+            "source": "Bolsai - dados de fundamentos (CVM)"}
+
 def collect(ticker, key, today):
     req = Request(f"{BASE}/fiis/{ticker}", headers={"X-API-Key": key,
                   "Accept": "application/json", "User-Agent": "Projeto-Renda-Futura"})
@@ -49,7 +62,7 @@ def collect(ticker, key, today):
         raw = response.read(1000001)
     if len(raw) > 1000000:
         raise ValueError("resposta excessiva")
-    return estimate(json.loads(raw), ticker, today)
+    return json.loads(raw)
 
 def self_test():
     p = {"ticker": "TEST11", "close_price": 10, "dividend_yield_ttm": 12,
@@ -63,6 +76,14 @@ def self_test():
         except (ValueError, TypeError, KeyError):
             continue
         raise AssertionError("entrada inválida aceita")
+    book = {**p, "book_value_per_share": 11, "net_asset_value": 100000}
+    assert patrimonial(book, "TEST11", date(2026, 2, 1))["book_value"] == 11
+    try:
+        patrimonial({**book, "ticker": "OTHER11"}, "TEST11", date(2026, 2, 1))
+    except ValueError:
+        pass
+    else:
+        raise AssertionError("ticker patrimonial divergente aceito")
     print("Testes de cálculo e validação: OK")
 
 def main():
@@ -76,15 +97,28 @@ def main():
         raise ValueError("Catálogo acima do limite de segurança da coleta")
     cache = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {"estimates": {}}
     values = cache["estimates"]
+    books = cache.setdefault("patrimonial", {})
     errors = []
     today = datetime.now(ZoneInfo("America/Sao_Paulo")).date()
     for ticker in tickers:
         try:
-            item = collect(ticker, key, today)
-            if item["reference"] >= values.get(ticker, {}).get("reference", ""):
-                values[ticker] = item
-            else:
-                errors.append(f"{ticker}: referência anterior ao cache")
+            payload = collect(ticker, key, today)
+            try:
+                item = estimate(payload, ticker, today)
+                if item["reference"] >= values.get(ticker, {}).get("reference", ""):
+                    values[ticker] = item
+                else:
+                    errors.append(f"{ticker}: referência anterior ao cache")
+            except (ValueError, TypeError, KeyError) as err:
+                errors.append(f"{ticker}: rendimento {type(err).__name__}")
+            try:
+                item = patrimonial(payload, ticker, today)
+                if item["reference"] >= books.get(ticker, {}).get("reference", ""):
+                    books[ticker] = item
+                else:
+                    errors.append(f"{ticker}: referência patrimonial anterior ao cache")
+            except (ValueError, TypeError, KeyError) as err:
+                errors.append(f"{ticker}: patrimônio {type(err).__name__}")
         except HTTPError as err:
             errors.append(f"{ticker}: HTTP {err.code}")
             if err.code in (401, 403, 429):
@@ -92,6 +126,7 @@ def main():
         except Exception as err:
             errors.append(f"{ticker}: {type(err).__name__}")
     cache["estimates"] = {k: v for k, v in values.items() if k in tickers}
+    cache["patrimonial"] = {k: v for k, v in books.items() if k in tickers}
     cache["last_attempt"] = now()
     cache["errors"] = errors
     OUT.parent.mkdir(exist_ok=True)
@@ -101,6 +136,7 @@ def main():
     for err in errors:
         print(err, file=sys.stderr)
     print(f"Estimativas disponíveis: {len(cache['estimates'])}/{len(tickers)}")
+    print(f"Dados patrimoniais disponíveis: {len(cache['patrimonial'])}/{len(tickers)}")
     return 1 if errors else 0
 
 if __name__ == "__main__":
