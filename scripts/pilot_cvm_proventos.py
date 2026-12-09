@@ -13,6 +13,7 @@ from pathlib import Path
 from urllib.parse import urlsplit
 from urllib.request import Request, urlopen
 from zoneinfo import ZoneInfo
+from parse_cvm_proventos import parse_petrobras, self_test as parser_self_test
 
 BASE = "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/IPE/DADOS/"
 DATASET = "https://dados.cvm.gov.br/dataset/cia_aberta-doc-ipe"
@@ -42,7 +43,7 @@ def safe_download(url, limit):
         raise ValueError("limite de tamanho excedido")
     return blob
 
-def read_index(blob, year, today, inventory=None):
+def read_index(blob, year, today, inventory=None, excluded=None):
     results = []
     start = today - timedelta(days=366)
     with zipfile.ZipFile(io.BytesIO(blob)) as z:
@@ -82,14 +83,28 @@ def read_index(blob, year, today, inventory=None):
         # Avisos genéricos são apenas candidatos à inspeção; nunca eventos confirmados.
         if not (explicit or notice):
             continue
+        reason = None
         try:
             delivery = date.fromisoformat(row["Data_Entrega"][:10])
             version = int(row["Versao"] or 1)
             protocol = (row["Protocolo_Entrega"] or "").strip()
             url = (row["Link_Download"] or "").strip()
-            if not start <= delivery <= today or not protocol or version < 1 or not official_link(url):
-                continue
+            if not start <= delivery <= today:
+                reason = "fora_da_janela"
+            elif not protocol:
+                reason = "protocolo_ausente"
+            elif version < 1:
+                reason = "versao_invalida"
+            elif not official_link(url):
+                reason = "link_nao_reconhecido"
         except (TypeError, ValueError, KeyError):
+            reason = "metadados_invalidos"
+        if reason:
+            if excluded is not None and reason != "fora_da_janela":
+                excluded.append({"ticker_reference": ticker, "category": row.get("Categoria"),
+                                 "delivery": row.get("Data_Entrega"), "reason": reason,
+                                 "version_raw": row.get("Versao"), "protocol": row.get("Protocolo_Entrega"),
+                                 "link": row.get("Link_Download")})
             continue
         if url.startswith("http://"):
             url = "https://" + url[7:]
@@ -111,7 +126,7 @@ def dedup(rows):
             items[key] = r
     return sorted(items.values(), key=lambda r: (r["delivered_on"], r["protocol"]), reverse=True)
 
-def diagnose_pdf(row):
+def diagnose_pdf(row, today):
     blob = safe_download(row["url"], 15_000_000)
     if not blob.startswith(b"%PDF-"):
         return {"status": "not_pdf"}
@@ -129,7 +144,8 @@ def diagnose_pdf(row):
               "dividend": "dividendo" in text, "jcp": "juros sobre capital" in text}
     return {"status": "text_extracted" if content.strip() else "no_text",
             "characters": len(content.strip()), "signals": fields,
-            "amounts_validated": False}
+            "amounts_validated": False,
+            "parser": parse_petrobras(content, row, today)}
 
 def self_test():
     fields = sorted(REQUIRED)
@@ -154,13 +170,14 @@ def self_test():
     assert any(r["version"] == 2 and r["ticker_reference"] == "PETR4" and r["explicit_proventos"] for r in rows)
     assert any(r["ticker_reference"] == "BBAS3" and not r["explicit_proventos"] for r in rows)
     print("Testes de seleção, versão, data e domínio: OK")
+    parser_self_test()
 
 def main():
     today = datetime.now(ZoneInfo("America/Sao_Paulo")).date()
-    rows, errors, inventory = [], [], {}
+    rows, errors, inventory, excluded = [], [], {}, []
     for year in (today.year - 1, today.year):
         try:
-            rows.extend(read_index(safe_download(f"{BASE}ipe_cia_aberta_{year}.zip", 50_000_000), year, today, inventory))
+            rows.extend(read_index(safe_download(f"{BASE}ipe_cia_aberta_{year}.zip", 50_000_000), year, today, inventory, excluded))
         except Exception as exc:
             errors.append(f"IPE {year}: {type(exc).__name__}: {exc}")
     rows = dedup(rows)
@@ -177,7 +194,7 @@ def main():
         for r in candidates[:5]:
             key = r["protocol"]
             try:
-                diagnostics[key] = diagnose_pdf(r)
+                diagnostics[key] = diagnose_pdf(r, today)
             except Exception as exc:
                 diagnostics[key] = {"status": "diagnostic_failed", "error": type(exc).__name__}
                 errors.append(f"{ticker} {key}: diagnóstico {type(exc).__name__}")
@@ -186,8 +203,13 @@ def main():
     report = {"status": "pilot_unvalidated", "source": DATASET,
               "license": "ODbL 1.0", "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
               "note": "Índice de documentos da CVM; não representa eventos financeiros nem histórico completo de pagamentos.",
-              "as_of": today.isoformat(), "documents": rows, "diagnostics": diagnostics, "category_inventory": inventory, "errors": errors}
+              "as_of": today.isoformat(), "documents": rows, "diagnostics": diagnostics, "category_inventory": inventory, "excluded_candidates": excluded, "errors": errors}
     (OUT / "cvm-proventos-piloto.json").write_text(json.dumps(report, ensure_ascii=False, indent=2)+"\n", encoding="utf-8")
+    from collections import Counter
+    print("Motivos de exclusão:", json.dumps(dict(Counter(x["reason"] for x in excluded)), ensure_ascii=False))
+    for item in excluded:
+        if normalized(item.get("category")) == "relatorio proventos":
+            print("Relatório de proventos excluído:", json.dumps(item, ensure_ascii=False))
     for error in errors:
         print(error, file=sys.stderr)
     return int(bool(errors))
