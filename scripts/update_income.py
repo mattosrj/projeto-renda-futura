@@ -60,9 +60,10 @@ def collect(ticker, key, today):
                   "Accept": "application/json", "User-Agent": "Projeto-Renda-Futura"})
     with urlopen(req, timeout=25) as response:
         raw = response.read(1000001)
+        remaining = response.headers.get("X-RateLimit-Remaining")
     if len(raw) > 1000000:
         raise ValueError("resposta excessiva")
-    return json.loads(raw)
+    return json.loads(raw), (int(remaining) if remaining is not None and remaining.isdigit() else None)
 
 def self_test():
     p = {"ticker": "TEST11", "close_price": 10, "dividend_yield_ttm": 12,
@@ -100,9 +101,18 @@ def main():
     books = cache.setdefault("patrimonial", {})
     errors = []
     today = datetime.now(ZoneInfo("America/Sao_Paulo")).date()
-    for ticker in tickers:
+    day_utc = datetime.now(timezone.utc).date().isoformat()
+    buckets = (values, books)
+    def collected_today(ticker):
+        return all(bucket.get(ticker, {}).get("fetched_at", "").startswith(day_utc)
+                   for bucket in buckets)
+    pending = [ticker for ticker in tickers if not collected_today(ticker)]
+    print(f"Ativos já coletados hoje (UTC): {len(tickers) - len(pending)}/{len(tickers)}")
+    if not pending:
+        print("Coleta diária completa; nenhuma nova requisição necessária.")
+    for ticker in pending:
         try:
-            payload = collect(ticker, key, today)
+            payload, remaining = collect(ticker, key, today)
             try:
                 item = estimate(payload, ticker, today)
                 if item["reference"] >= values.get(ticker, {}).get("reference", ""):
@@ -119,6 +129,9 @@ def main():
                     errors.append(f"{ticker}: referência patrimonial anterior ao cache")
             except (ValueError, TypeError, KeyError) as err:
                 errors.append(f"{ticker}: patrimônio {type(err).__name__}")
+            if remaining is not None and remaining <= 10 and ticker != pending[-1]:
+                errors.append("Reserva de 10 requisições atingida; coleta parcial.")
+                break
         except HTTPError as err:
             errors.append(f"{ticker}: HTTP {err.code}")
             if err.code in (401, 403, 429):
@@ -129,6 +142,8 @@ def main():
     cache["patrimonial"] = {k: v for k, v in books.items() if k in tickers}
     cache["last_attempt"] = now()
     cache["errors"] = errors
+    if not errors:
+        cache["last_success"] = now()
     OUT.parent.mkdir(exist_ok=True)
     tmp = OUT.with_suffix(".tmp")
     tmp.write_text(json.dumps(cache, ensure_ascii=False, indent=2, allow_nan=False) + "\n", encoding="utf-8")
