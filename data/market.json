@@ -1,30 +1,306 @@
 {
   "quotes": {
     "GARE11": {
-      "price": 7.99,
-      "reference": "2026-12-07",
-      "fetched_at": "2026-12-08T22:02:03.469230+00:00",
+      "price": 7.95,
+      "reference": "2026-12-08",
+      "fetched_at": "2026-12-09T06:00:43.001446+00:00",
       "source": "Bolsai / B3"
     },
     "MXRF11": {
-      "price": 8.75,
-      "reference": "2026-12-07",
-      "fetched_at": "2026-12-08T22:02:03.645544+00:00",
+      "price": 8.73,
+      "reference": "2026-12-08",
+      "fetched_at": "2026-12-09T06:00:43.256734+00:00",
       "source": "Bolsai / B3"
     },
     "HGLG11": {
-      "price": 142.0,
-      "reference": "2026-12-07",
-      "fetched_at": "2026-12-08T22:02:04.269795+00:00",
+      "price": 141.6,
+      "reference": "2026-12-08",
+      "fetched_at": "2026-12-09T06:00:44.053851+00:00",
       "source": "Bolsai / B3"
     },
     "KNRI11": {
-      "price": 150.15,
-      "reference": "2026-12-07",
-      "fetched_at": "2026-12-08T22:02:04.473429+00:00",
+      "price": 148.3,
+      "reference": "2026-12-08",
+      "fetched_at": "2026-12-09T06:00:44.313444+00:00",
+      "source": "Bolsai / B3"
+    },
+    "ALZR11": {
+      "price": 9.74,
+      "reference": "2026-12-08",
+      "fetched_at": "2026-12-09T06:00:44.669439+00:00",
+      "source": "Bolsai / B3"
+    },
+    "BBIG11": {
+      "price": 5.14,
+      "reference": "2026-12-08",
+      "fetched_at": "2026-12-09T06:00:45.419608+00:00",
+      "source": "Bolsai / B3"
+    },
+    "BPML11": {
+      "price": 88.9,
+      "reference": "2026-12-08",
+      "fetched_at": "2026-12-09T06:00:46.211376+00:00",
+      "source": "Bolsai / B3"
+    },
+    "BRCO11": {
+      "price": 105.2,
+      "reference": "2026-12-08",
+      "fetched_at": "2026-12-09T06:00:46.453693+00:00",
+      "source": "Bolsai / B3"
+    },
+    "BRCR11": {
+      "price": 39.69,
+      "reference": "2026-12-08",
+      "fetched_at": "2026-12-09T06:00:47.226472+00:00",
+      "source": "Bolsai / B3"
+    },
+    "BTCI11": {
+      "price": 7.78,
+      "reference": "2026-12-08",
+      "fetched_at": "2026-12-09T06:00:48.017570+00:00",
+      "source": "Bolsai / B3"
+    },
+    "BTHF11": {
+      "price": 7.82,
+      "reference": "2026-12-08",
+      "fetched_at": "2026-12-09T06:00:48.265068+00:00",
+      "source": "Bolsai / B3"
+    },
+    "BTLG11": {
+      "price": 96.8,
+      "reference": "2026-12-08",
+      "fetched_at": "2026-12-09T06:00:48.512510+00:00",
+      "source": "Bolsai / B3"
+    },
+    "CPSH11": {
+      "price": 9.34,
+      "reference": "2026-12-08",
+      "fetched_at": "2026-12-09T06:00:48.757474+00:00",
+      "source": "Bolsai / B3"
+    },
+    "GTWR11": {
+      "price": 75.46,
+      "reference": "2026-12-08",
+      "fetched_at": "2026-12-09T06:00:49.004837+00:00",
+      "source": "Bolsai / B3"
+    },
+    "HFOF11": {
+      "price": 5.46,
+      "reference": "2026-12-08",
+      "fetched_at": "2026-12-09T06:00:49.246932+00:00",
+      "source": "Bolsai / B3"
+    },
+    "HGBS11": {
+      "price": 17.6,
+      "reference": "2026-12-08",
+      "fetched_at": "2026-12-09T06:00:49.483939+00:00",
+      "source": "Bolsai / B3"
+    },
+    "HGCR11": {
+      "price": 86.63,
+      "reference": "2026-12-08",
+      "fetched_at": "2026-12-09T06:00:49.719480+00:00",
+      "source": "Bolsai / B3"
+    },
+    "HGRE11": {
+      "price": 109.31,
+      "reference": "2026-12-08",
+      "fetched_at": "2026-12-09T06:00:49.957806+00:00",
+      "source": "Bolsai / B3"
+    },
+    "HGRU11": {
+      "price": 113.75,
+      "reference": "2026-12-08",
+      "fetched_at": "2026-12-09T06:00:50.212405+00:00",
+      "source": "Bolsai / B3"
+    },
+    "HSLG11": {
+      "price": 75.48,
+      "reference": "2026-12-08",
+      "fetched_at": "2026-12-09T06:00:50.465407+00:00",
+      "source": "Bolsai / B3"
+    },
+    "HSML11": {
+      "price": 78.91,
+      "reference": "2026-12-08",
+      "fetched_at": "2026-12-09T06:00:50.707642+00:00",
+      "source": "Bolsai / B3"
+    },
+    "HTMX11": {
+      "price": 129.01,
+      "reference": "2026-12-08",
+      "fetched_at": "2026-12-09T06:00:50.960450+00:00",
+      "source": "Bolsai / B3"
+    },
+    "IRIM11": {
+      "price": 58.27,
+      "reference": "2026-12-08",
+      "fetched_at": "2026-12-09T06:00:51.248701+00:00",
+      "source": "Bolsai / B3"
+    },
+    "JSRE11": {
+      "price": 58.65,
+      "reference": "2026-12-08",
+      "fetched_at": "2026-12-09T06:00:51.493291+00:00",
+      "source": "Bolsai / B3"
+    },
+    "KFOF11": {
+      "price": 73.18,
+      "reference": "2026-12-08",
+      "fetched_at": "2026-12-09T06:00:51.732446+00:00",
+      "source": "Bolsai / B3"
+    },
+    "KNCR11": {
+      "price": 101.94,
+      "reference": "2026-12-08",
+      "fetched_at": "2026-12-09T06:00:51.984486+00:00",
+      "source": "Bolsai / B3"
+    },
+    "KNHF11": {
+      "price": 84.7,
+      "reference": "2026-12-08",
+      "fetched_at": "2026-12-09T06:00:52.526562+00:00",
+      "source": "Bolsai / B3"
+    },
+    "KNHY11": {
+      "price": 91.0,
+      "reference": "2026-12-08",
+      "fetched_at": "2026-12-09T06:00:52.762514+00:00",
+      "source": "Bolsai / B3"
+    },
+    "KNIP11": {
+      "price": 86.3,
+      "reference": "2026-12-08",
+      "fetched_at": "2026-12-09T06:00:53.005830+00:00",
+      "source": "Bolsai / B3"
+    },
+    "KNSC11": {
+      "price": 8.3,
+      "reference": "2026-12-08",
+      "fetched_at": "2026-12-09T06:00:53.241081+00:00",
+      "source": "Bolsai / B3"
+    },
+    "KNUQ11": {
+      "price": 95.97,
+      "reference": "2026-12-08",
+      "fetched_at": "2026-12-09T06:00:53.484738+00:00",
+      "source": "Bolsai / B3"
+    },
+    "LVBI11": {
+      "price": 99.88,
+      "reference": "2026-12-08",
+      "fetched_at": "2026-12-09T06:00:54.254076+00:00",
+      "source": "Bolsai / B3"
+    },
+    "MCCI11": {
+      "price": 89.44,
+      "reference": "2026-12-08",
+      "fetched_at": "2026-12-09T06:00:54.478745+00:00",
+      "source": "Bolsai / B3"
+    },
+    "PVBI11": {
+      "price": 61.68,
+      "reference": "2026-12-08",
+      "fetched_at": "2026-12-09T06:00:54.732323+00:00",
+      "source": "Bolsai / B3"
+    },
+    "RBRY11": {
+      "price": 75.29,
+      "reference": "2026-12-08",
+      "fetched_at": "2026-12-09T06:00:54.969882+00:00",
+      "source": "Bolsai / B3"
+    },
+    "RBVA11": {
+      "price": 7.53,
+      "reference": "2026-12-08",
+      "fetched_at": "2026-12-09T06:00:55.194496+00:00",
+      "source": "Bolsai / B3"
+    },
+    "RCRB11": {
+      "price": 130.66,
+      "reference": "2026-12-08",
+      "fetched_at": "2026-12-09T06:00:55.967062+00:00",
+      "source": "Bolsai / B3"
+    },
+    "RECR11": {
+      "price": 67.91,
+      "reference": "2026-12-08",
+      "fetched_at": "2026-12-09T06:00:56.193806+00:00",
+      "source": "Bolsai / B3"
+    },
+    "RZTR11": {
+      "price": 68.0,
+      "reference": "2026-12-08",
+      "fetched_at": "2026-12-09T06:00:56.419449+00:00",
+      "source": "Bolsai / B3"
+    },
+    "TRXF11": {
+      "price": 51.05,
+      "reference": "2026-12-08",
+      "fetched_at": "2026-12-09T06:00:56.665321+00:00",
+      "source": "Bolsai / B3"
+    },
+    "VGHF11": {
+      "price": 4.07,
+      "reference": "2026-12-08",
+      "fetched_at": "2026-12-09T06:00:56.902399+00:00",
+      "source": "Bolsai / B3"
+    },
+    "VGIP11": {
+      "price": 62.95,
+      "reference": "2026-12-08",
+      "fetched_at": "2026-12-09T06:00:57.134477+00:00",
+      "source": "Bolsai / B3"
+    },
+    "VGIR11": {
+      "price": 8.47,
+      "reference": "2026-12-08",
+      "fetched_at": "2026-12-09T06:00:57.380889+00:00",
+      "source": "Bolsai / B3"
+    },
+    "VILG11": {
+      "price": 88.66,
+      "reference": "2026-12-08",
+      "fetched_at": "2026-12-09T06:00:57.608472+00:00",
+      "source": "Bolsai / B3"
+    },
+    "VISC11": {
+      "price": 99.51,
+      "reference": "2026-12-08",
+      "fetched_at": "2026-12-09T06:00:57.877287+00:00",
+      "source": "Bolsai / B3"
+    },
+    "VRTA11": {
+      "price": 63.26,
+      "reference": "2026-12-08",
+      "fetched_at": "2026-12-09T06:00:58.098859+00:00",
+      "source": "Bolsai / B3"
+    },
+    "XPCI11": {
+      "price": 74.7,
+      "reference": "2026-12-08",
+      "fetched_at": "2026-12-09T06:00:58.334264+00:00",
+      "source": "Bolsai / B3"
+    },
+    "XPLG11": {
+      "price": 88.22,
+      "reference": "2026-12-08",
+      "fetched_at": "2026-12-09T06:00:58.587362+00:00",
+      "source": "Bolsai / B3"
+    },
+    "XPML11": {
+      "price": 89.35,
+      "reference": "2026-12-08",
+      "fetched_at": "2026-12-09T06:00:58.823174+00:00",
+      "source": "Bolsai / B3"
+    },
+    "XPSF11": {
+      "price": 5.92,
+      "reference": "2026-12-08",
+      "fetched_at": "2026-12-09T06:00:59.067968+00:00",
       "source": "Bolsai / B3"
     }
   },
-  "last_attempt": "2026-12-08T22:02:04.473453+00:00",
+  "last_attempt": "2026-12-09T06:00:59.068041+00:00",
   "errors": []
 }
