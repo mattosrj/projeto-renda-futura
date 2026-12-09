@@ -1,0 +1,152 @@
+[
+  {
+    "code": "AXIA3",
+    "name": "AXIA Energia",
+    "sector": "Utilidade pública"
+  },
+  {
+    "code": "B3SA3",
+    "name": "B3",
+    "sector": "Financeiro"
+  },
+  {
+    "code": "BBAS3",
+    "name": "Banco do Brasil",
+    "sector": "Financeiro"
+  },
+  {
+    "code": "BBDC4",
+    "name": "Bradesco",
+    "sector": "Financeiro"
+  },
+  {
+    "code": "BBSE3",
+    "name": "BB Seguridade",
+    "sector": "Financeiro"
+  },
+  {
+    "code": "BPAC11",
+    "name": "BTG Pactual",
+    "sector": "Financeiro"
+  },
+  {
+    "code": "CMIG4",
+    "name": "Cemig",
+    "sector": "Utilidade pública"
+  },
+  {
+    "code": "EGIE3",
+    "name": "Engie Brasil",
+    "sector": "Utilidade pública"
+  },
+  {
+    "code": "EMBJ3",
+    "name": "Embraer",
+    "sector": "Bens industriais"
+  },
+  {
+    "code": "EQTL3",
+    "name": "Equatorial",
+    "sector": "Utilidade pública"
+  },
+  {
+    "code": "GGBR4",
+    "name": "Gerdau",
+    "sector": "Materiais básicos"
+  },
+  {
+    "code": "ITSA4",
+    "name": "Itaúsa",
+    "sector": "Financeiro"
+  },
+  {
+    "code": "ITUB4",
+    "name": "Itaú Unibanco",
+    "sector": "Financeiro"
+  },
+  {
+    "code": "KLBN11",
+    "name": "Klabin",
+    "sector": "Materiais básicos"
+  },
+  {
+    "code": "LREN3",
+    "name": "Lojas Renner",
+    "sector": "Consumo cíclico"
+  },
+  {
+    "code": "PETR4",
+    "name": "Petrobras",
+    "sector": "Petróleo e gás"
+  },
+  {
+    "code": "PRIO3",
+    "name": "PRIO",
+    "sector": "Petróleo e gás"
+  },
+  {
+    "code": "RADL3",
+    "name": "RD Saúde",
+    "sector": "Saúde"
+  },
+  {
+    "code": "RAIL3",
+    "name": "Rumo",
+    "sector": "Bens industriais"
+  },
+  {
+    "code": "RDOR3",
+    "name": "Rede D'Or",
+    "sector": "Saúde"
+  },
+  {
+    "code": "RENT3",
+    "name": "Localiza",
+    "sector": "Consumo cíclico"
+  },
+  {
+    "code": "SBSP3",
+    "name": "Sabesp",
+    "sector": "Utilidade pública"
+  },
+  {
+    "code": "SUZB3",
+    "name": "Suzano",
+    "sector": "Materiais básicos"
+  },
+  {
+    "code": "TAEE11",
+    "name": "Taesa",
+    "sector": "Utilidade pública"
+  },
+  {
+    "code": "TIMS3",
+    "name": "TIM",
+    "sector": "Comunicações"
+  },
+  {
+    "code": "TOTS3",
+    "name": "TOTVS",
+    "sector": "Tecnologia"
+  },
+  {
+    "code": "UGPA3",
+    "name": "Ultrapar",
+    "sector": "Petróleo e gás"
+  },
+  {
+    "code": "VALE3",
+    "name": "Vale",
+    "sector": "Materiais básicos"
+  },
+  {
+    "code": "VIVT3",
+    "name": "Telefônica Brasil (Vivo)",
+    "sector": "Comunicações"
+  },
+  {
+    "code": "WEGE3",
+    "name": "WEG",
+    "sector": "Bens industriais"
+  }
+]
