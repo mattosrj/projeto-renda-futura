@@ -1,0 +1,40 @@
+name: Atualizar estimativas de rendimentos FIIs
+on:
+  schedule:
+    - cron: '5 5 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: dados-oficiais
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Testar calculo e validacao
+        run: python3 scripts/update_income.py --self-test
+      - name: Consultar fundamentos gratuitos Bolsai
+        id: collect
+        continue-on-error: true
+        env:
+          BOLSAI_API_KEY: ${{ secrets.BOLSAI_API_KEY }}
+        run: python3 scripts/update_income.py
+      - name: Salvar estimativas para o simulador
+        run: |
+          test -s data/income.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/income.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: atualiza estimativas de rendimento dos FIIs"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+      - name: Sinalizar falha de coleta
+        if: steps.collect.outcome == 'failure'
+        run: exit 1
