@@ -1,0 +1,102 @@
+[
+  {
+    "slug": "bitcoin",
+    "symbol": "BTC",
+    "name": "Bitcoin"
+  },
+  {
+    "slug": "ethereum",
+    "symbol": "ETH",
+    "name": "Ethereum"
+  },
+  {
+    "slug": "ripple",
+    "symbol": "XRP",
+    "name": "XRP"
+  },
+  {
+    "slug": "binance-coin",
+    "symbol": "BNB",
+    "name": "BNB"
+  },
+  {
+    "slug": "solana",
+    "symbol": "SOL",
+    "name": "Solana"
+  },
+  {
+    "slug": "dogecoin",
+    "symbol": "DOGE",
+    "name": "Dogecoin"
+  },
+  {
+    "slug": "cardano",
+    "symbol": "ADA",
+    "name": "Cardano"
+  },
+  {
+    "slug": "tron",
+    "symbol": "TRX",
+    "name": "TRON"
+  },
+  {
+    "slug": "chainlink",
+    "symbol": "LINK",
+    "name": "Chainlink"
+  },
+  {
+    "slug": "avalanche",
+    "symbol": "AVAX",
+    "name": "Avalanche"
+  },
+  {
+    "slug": "litecoin",
+    "symbol": "LTC",
+    "name": "Litecoin"
+  },
+  {
+    "slug": "bitcoin-cash",
+    "symbol": "BCH",
+    "name": "Bitcoin Cash"
+  },
+  {
+    "slug": "stellar",
+    "symbol": "XLM",
+    "name": "Stellar"
+  },
+  {
+    "slug": "monero",
+    "symbol": "XMR",
+    "name": "Monero"
+  },
+  {
+    "slug": "polkadot",
+    "symbol": "DOT",
+    "name": "Polkadot"
+  },
+  {
+    "slug": "uniswap",
+    "symbol": "UNI",
+    "name": "Uniswap"
+  },
+  {
+    "slug": "cosmos",
+    "symbol": "ATOM",
+    "name": "Cosmos"
+  },
+  {
+    "slug": "near-protocol",
+    "symbol": "NEAR",
+    "name": "NEAR Protocol"
+  },
+  {
+    "slug": "aptos",
+    "symbol": "APT",
+    "name": "Aptos"
+  },
+  {
+    "slug": "sui",
+    "symbol": "SUI",
+    "name": "Sui"
+  }
+]
