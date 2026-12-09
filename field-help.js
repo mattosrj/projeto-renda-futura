@@ -7,6 +7,7 @@
   "Meta mensal (R$)": "Renda mensal em rendimentos que você deseja alcançar com os FIIs. O simulador estima em quantos meses ela pode ser atingida.",
   "Período": "Escolha um prazo fixo de projeção ou calcule até atingir sua meta de renda mensal, dentro do limite de 100 anos.",
   "Categoria para seleção": "Filtra os fundos disponíveis para escolha por categoria, sem alterar o aporte ou os cálculos.",
+  "Buscar fundo": "Digite parte ou todo o código do FII para filtrar o seletor deste cartão. Depois escolha o fundo na lista. A pesquisa respeita a categoria selecionada.",
   "Fundo": "Escolha o FII a simular. A cotação de fechamento é preenchida automaticamente quando disponível. Em Personalizado, informe suas próprias premissas.",
   "Preço de mercado da cota (R$)": "Preço de negociação de uma cota, utilizado para calcular quantas cotas podem ser compradas. A referência de fechamento vem da Bolsai/B3 e pode ser editada. Não confunda com o valor patrimonial da CVM.",
   "Rendimento mensal por cota (R$)": "Valor mensal em reais que cada cota distribuiria neste cenário. Quando disponível, o campo usa uma média mensal estimada pelo DY dos últimos 12 meses da Bolsai. Não é o último pagamento. Você pode alterar o valor; rendimentos futuros não são garantidos.",
