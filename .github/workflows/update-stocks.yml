@@ -1,0 +1,41 @@
+name: Atualizar cotacoes e fundamentos de acoes
+on:
+  schedule:
+    - cron: '45 6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: dados-oficiais
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Testar validacao
+        run: python3 scripts/update_stocks.py --self-test
+      - name: Consultar cotacoes e fundamentos
+        id: collect
+        continue-on-error: true
+        env:
+          BOLSAI_API_KEY: ${{ secrets.BOLSAI_API_KEY }}
+        run: python3 scripts/update_stocks.py
+      - name: Salvar referencias para o simulador
+        if: always()
+        run: |
+          test -s data/stocks.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/stocks.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: atualiza referencias de acoes"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+      - name: Sinalizar falhas
+        if: steps.collect.outcome == 'failure'
+        run: exit 1
