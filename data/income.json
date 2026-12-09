@@ -451,8 +451,10 @@
       "method": "dy_12m_average"
     }
   },
-  "last_attempt": "2026-12-09T05:58:56.208441+00:00",
-  "errors": [],
+  "last_attempt": "2026-12-09T18:47:10.977868+00:00",
+  "errors": [
+    "GARE11: HTTP 429"
+  ],
   "patrimonial": {
     "GARE11": {
       "book_value": 9.002498,
