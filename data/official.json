@@ -2,27 +2,27 @@
   "bcb": {
     "selic": {
       "value": 13.75,
-      "reference": "2026-12-08",
+      "reference": "2026-12-09",
       "unit": "% a.a.",
       "source": "Banco Central do Brasil (SGS)",
       "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados/ultimos/10?formato=json",
-      "fetched_at": "2026-12-08T02:13:40.068441+00:00"
+      "fetched_at": "2026-12-09T07:42:55.127443+00:00"
     },
     "cdi": {
       "value": 13.65,
-      "reference": "2026-12-04",
+      "reference": "2026-12-07",
       "unit": "% a.a.",
       "source": "Banco Central do Brasil (SGS)",
       "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4389/dados/ultimos/10?formato=json",
-      "fetched_at": "2026-12-08T02:13:40.723601+00:00"
+      "fetched_at": "2026-12-09T07:42:55.632847+00:00"
     },
     "tr": {
-      "value": 0.1098,
-      "reference": "2026-12-04",
+      "value": 0.1689,
+      "reference": "2026-12-07",
       "unit": "% a.m.",
       "source": "Banco Central do Brasil (SGS)",
       "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.226/dados/ultimos/10?formato=json",
-      "fetched_at": "2026-12-08T02:13:41.467458+00:00"
+      "fetched_at": "2026-12-09T07:42:55.872352+00:00"
     }
   },
   "cvm": {
@@ -33,7 +33,7 @@
       "version": 1,
       "source": "CVM - Informe Mensal Estruturado",
       "url": "https://dados.cvm.gov.br/dados/FII/DOC/INF_MENSAL/DADOS/inf_mensal_fii_2026.zip",
-      "fetched_at": "2026-12-08T02:13:41.770552+00:00"
+      "fetched_at": "2026-12-09T07:42:56.044032+00:00"
     },
     "KNRI11": {
       "book_value": 163.177960471417,
@@ -42,7 +42,7 @@
       "version": 1,
       "source": "CVM - Informe Mensal Estruturado",
       "url": "https://dados.cvm.gov.br/dados/FII/DOC/INF_MENSAL/DADOS/inf_mensal_fii_2026.zip",
-      "fetched_at": "2026-12-08T02:13:41.770910+00:00"
+      "fetched_at": "2026-12-09T07:42:56.044437+00:00"
     },
     "GARE11": {
       "book_value": 9.00249757,
@@ -51,7 +51,7 @@
       "version": 1,
       "source": "CVM - Informe Mensal Estruturado",
       "url": "https://dados.cvm.gov.br/dados/FII/DOC/INF_MENSAL/DADOS/inf_mensal_fii_2026.zip",
-      "fetched_at": "2026-12-08T02:13:41.791161+00:00"
+      "fetched_at": "2026-12-09T07:42:56.064052+00:00"
     },
     "MXRF11": {
       "book_value": 9.163862,
@@ -60,9 +60,9 @@
       "version": 2,
       "source": "CVM - Informe Mensal Estruturado",
       "url": "https://dados.cvm.gov.br/dados/FII/DOC/INF_MENSAL/DADOS/inf_mensal_fii_2026.zip",
-      "fetched_at": "2026-12-08T02:13:41.832847+00:00"
+      "fetched_at": "2026-12-09T07:42:56.103864+00:00"
     }
   },
-  "last_attempt": "2026-12-08T02:13:41.833772+00:00",
+  "last_attempt": "2026-12-09T07:42:56.104697+00:00",
   "errors": []
 }
