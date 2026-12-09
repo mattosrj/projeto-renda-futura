@@ -25,9 +25,12 @@ jobs:
           BOLSAI_API_KEY: ${{ secrets.BOLSAI_API_KEY }}
         run: python3 scripts/update_stocks.py
       - name: Salvar referencias para o simulador
-        if: always()
+        if: steps.collect.outcome == 'success' || steps.collect.outcome == 'failure'
         run: |
-          test -s data/stocks.json
+          if [ ! -s data/stocks.json ]; then
+            echo 'Nenhum cache gerado; consulte a etapa de coleta.'
+            exit 1
+          fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/stocks.json
@@ -37,5 +40,5 @@ jobs:
             git push origin HEAD:main
           fi
       - name: Sinalizar falhas
-        if: steps.collect.outcome == 'failure'
+        if: always() && steps.collect.outcome == 'failure'
         run: exit 1
