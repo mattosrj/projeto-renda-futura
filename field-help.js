@@ -10,6 +10,10 @@
   "Buscar criptomoeda": "Digite o nome ou o símbolo para filtrar as criptomoedas disponíveis.",
   "Criptomoeda": "Escolha a moeda para consultar seu preço de referência em reais. A escolha não altera a taxa anual hipotética.",
   "Preço de referência (R$)": "Cotação de uma unidade da criptomoeda em reais. Pode ser editada para estimar quantas unidades o valor inicial e o aporte mensal comprariam. Não prevê preços futuros.",
+  "Buscar ação": "Digite o código ou nome da empresa para filtrar o seletor de ativos.",
+  "Setor econômico": "Filtra as ações pelo setor de atuação. A seleção atual é mantida até escolher outra ação.",
+  "Ação": "Escolha uma ação ou unit para consultar a cotação e os fundamentos disponíveis. Em cenário genérico, informe todas as premissas manualmente.",
+  "Preço de referência da ação (R$)": "Preço de fechamento informado pela Bolsai/B3, editável para estimar quantas ações inteiras os valores informados comprariam hoje. Não prevê preços futuros.",
   "Buscar fundo": "Digite parte ou todo o código do FII para filtrar o seletor deste cartão. Depois escolha o fundo na lista. A pesquisa respeita a categoria selecionada.",
   "Fundo": "Escolha o FII a simular. A cotação de fechamento é preenchida automaticamente quando disponível. Em Personalizado, informe suas próprias premissas.",
   "Preço de mercado da cota (R$)": "Preço de negociação de uma cota, utilizado para calcular quantas cotas podem ser compradas. A referência de fechamento vem da Bolsai/B3 e pode ser editada. Não confunda com o valor patrimonial da CVM.",
@@ -27,7 +31,7 @@
   "Renda mensal desejada (R$ de hoje)": "Renda mensal que você pretende obter na independência financeira, expressa em reais com o poder de compra atual.",
   "Taxa de retirada anual hipotética (%)": "Percentual do patrimônio que você pretende retirar por ano. Serve para estimar o patrimônio necessário para a meta, sem garantir sua sustentabilidade.",
   "Variação anual do preço (%)": "Valorização ou desvalorização anual hipotética dos ativos. Valores negativos simulam quedas de preço; não inclui os dividendos.",
-  "Dividendos anuais sobre o patrimônio (%)": "Percentual anual hipotético do patrimônio distribuído em dividendos. O simulador estima o recebimento mensal e reinveste os valores.",
+  "Dividendos anuais sobre o patrimônio (%)": "Percentual anual hipotético do patrimônio distribuído em proventos. Se o DY histórico da ação estiver disponível, ele é usado como premissa editável. Não garante pagamentos futuros. A projeção estima recebimentos mensais e reinveste os valores.",
   "Variação anual hipotética (%)": "Valorização ou desvalorização anual hipotética das criptomoedas. Valores negativos simulam quedas; o retorno real pode ser muito diferente."
 };
   const tooltip = document.createElement('div');
