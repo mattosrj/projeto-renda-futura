@@ -1,0 +1,39 @@
+name: Atualizar cotacoes de criptomoedas
+on:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: dados-oficiais
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Testar validacao
+        run: python3 scripts/update_crypto.py --self-test
+      - name: Coletar cotacoes BRL em lote
+        id: collect
+        continue-on-error: true
+        run: python3 scripts/update_crypto.py
+      - name: Salvar referencias
+        if: always()
+        run: |
+          test -s data/crypto.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/crypto.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: atualiza referencias de criptomoedas"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+      - name: Sinalizar falhas
+        if: steps.collect.outcome == 'failure'
+        run: exit 1
