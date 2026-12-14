@@ -33,7 +33,7 @@
       "version": 1,
       "source": "CVM - Informe Mensal Estruturado",
       "url": "https://dados.cvm.gov.br/dados/FII/DOC/INF_MENSAL/DADOS/inf_mensal_fii_2026.zip",
-      "fetched_at": "2026-12-13T10:00:11.580718+00:00"
+      "fetched_at": "2026-12-14T10:47:55.861042+00:00"
     },
     "KNRI11": {
       "book_value": 163.177960471417,
@@ -42,7 +42,7 @@
       "version": 1,
       "source": "CVM - Informe Mensal Estruturado",
       "url": "https://dados.cvm.gov.br/dados/FII/DOC/INF_MENSAL/DADOS/inf_mensal_fii_2026.zip",
-      "fetched_at": "2026-12-13T10:00:11.581097+00:00"
+      "fetched_at": "2026-12-14T10:47:55.861329+00:00"
     },
     "GARE11": {
       "book_value": 9.00249757,
@@ -51,7 +51,7 @@
       "version": 1,
       "source": "CVM - Informe Mensal Estruturado",
       "url": "https://dados.cvm.gov.br/dados/FII/DOC/INF_MENSAL/DADOS/inf_mensal_fii_2026.zip",
-      "fetched_at": "2026-12-13T10:00:11.603129+00:00"
+      "fetched_at": "2026-12-14T10:47:55.877713+00:00"
     },
     "MXRF11": {
       "book_value": 9.163862,
@@ -60,12 +60,12 @@
       "version": 2,
       "source": "CVM - Informe Mensal Estruturado",
       "url": "https://dados.cvm.gov.br/dados/FII/DOC/INF_MENSAL/DADOS/inf_mensal_fii_2026.zip",
-      "fetched_at": "2026-12-13T10:00:11.647729+00:00"
+      "fetched_at": "2026-12-14T10:47:55.911382+00:00"
     }
   },
-  "last_attempt": "2026-12-13T10:00:11.648699+00:00",
+  "last_attempt": "2026-12-14T10:47:55.912205+00:00",
   "errors": [
-    "BCB selic: HTTP Error 503: Service Unavailable",
+    "BCB selic: Expecting value: line 1 column 1 (char 0)",
     "BCB cdi: HTTP Error 503: Service Unavailable",
     "BCB tr: HTTP Error 503: Service Unavailable"
   ]
