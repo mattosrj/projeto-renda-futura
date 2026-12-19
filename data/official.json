@@ -10,19 +10,19 @@
     },
     "cdi": {
       "value": 13.65,
-      "reference": "2026-12-16",
+      "reference": "2026-12-17",
       "unit": "% a.a.",
       "source": "Banco Central do Brasil (SGS)",
       "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4389/dados/ultimos/10?formato=json",
-      "fetched_at": "2026-12-18T02:23:57.769135+00:00"
+      "fetched_at": "2026-12-19T02:15:32.945396+00:00"
     },
     "tr": {
-      "value": 0.1689,
-      "reference": "2026-12-16",
+      "value": 0.1417,
+      "reference": "2026-12-17",
       "unit": "% a.m.",
       "source": "Banco Central do Brasil (SGS)",
       "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.226/dados/ultimos/10?formato=json",
-      "fetched_at": "2026-12-18T02:23:58.578435+00:00"
+      "fetched_at": "2026-12-19T02:15:33.712403+00:00"
     }
   },
   "cvm": {
@@ -33,7 +33,7 @@
       "version": 1,
       "source": "CVM - Informe Mensal Estruturado",
       "url": "https://dados.cvm.gov.br/dados/FII/DOC/INF_MENSAL/DADOS/inf_mensal_fii_2026.zip",
-      "fetched_at": "2026-12-18T02:23:58.833505+00:00"
+      "fetched_at": "2026-12-19T02:15:33.989260+00:00"
     },
     "KNRI11": {
       "book_value": 163.177960471417,
@@ -42,7 +42,7 @@
       "version": 1,
       "source": "CVM - Informe Mensal Estruturado",
       "url": "https://dados.cvm.gov.br/dados/FII/DOC/INF_MENSAL/DADOS/inf_mensal_fii_2026.zip",
-      "fetched_at": "2026-12-18T02:23:58.833923+00:00"
+      "fetched_at": "2026-12-19T02:15:33.989565+00:00"
     },
     "GARE11": {
       "book_value": 9.00249757,
@@ -51,7 +51,7 @@
       "version": 1,
       "source": "CVM - Informe Mensal Estruturado",
       "url": "https://dados.cvm.gov.br/dados/FII/DOC/INF_MENSAL/DADOS/inf_mensal_fii_2026.zip",
-      "fetched_at": "2026-12-18T02:23:58.855126+00:00"
+      "fetched_at": "2026-12-19T02:15:34.006129+00:00"
     },
     "MXRF11": {
       "book_value": 9.163862,
@@ -60,10 +60,10 @@
       "version": 2,
       "source": "CVM - Informe Mensal Estruturado",
       "url": "https://dados.cvm.gov.br/dados/FII/DOC/INF_MENSAL/DADOS/inf_mensal_fii_2026.zip",
-      "fetched_at": "2026-12-18T02:23:58.898061+00:00"
+      "fetched_at": "2026-12-19T02:15:34.040120+00:00"
     }
   },
-  "last_attempt": "2026-12-18T02:23:58.898937+00:00",
+  "last_attempt": "2026-12-19T02:15:34.040857+00:00",
   "errors": [
     "BCB selic: max() iterable argument is empty"
   ]
