@@ -2,280 +2,280 @@
   "estimates": {
     "GARE11": {
       "monthly_estimate": 0.08,
-      "dy_12m_pct": 12.72,
-      "basis_price": 7.83,
+      "dy_12m_pct": 12.48,
+      "basis_price": 7.98,
       "reference": "2026-10-01",
-      "fetched_at": "2026-12-22T12:32:29.384489+00:00",
+      "fetched_at": "2026-12-23T12:08:13.661599+00:00",
       "source": "Bolsai - fundamentos de FII",
       "method": "dy_12m_average"
     },
     "MXRF11": {
       "monthly_estimate": 0.1,
-      "dy_12m_pct": 13.8,
-      "basis_price": 8.59,
+      "dy_12m_pct": 13.75,
+      "basis_price": 8.62,
       "reference": "2026-10-01",
-      "fetched_at": "2026-12-22T12:32:29.635088+00:00",
+      "fetched_at": "2026-12-23T12:08:13.899379+00:00",
       "source": "Bolsai - fundamentos de FII",
       "method": "dy_12m_average"
     },
     "HGLG11": {
       "monthly_estimate": 1.13,
       "dy_12m_pct": 9.22,
-      "basis_price": 147.0,
+      "basis_price": 146.91,
       "reference": "2026-10-01",
-      "fetched_at": "2026-12-22T12:32:29.882230+00:00",
+      "fetched_at": "2026-12-23T12:08:14.821748+00:00",
       "source": "Bolsai - fundamentos de FII",
       "method": "dy_12m_average"
     },
     "KNRI11": {
       "monthly_estimate": 1.12,
-      "dy_12m_pct": 8.69,
-      "basis_price": 154.4,
+      "dy_12m_pct": 8.64,
+      "basis_price": 155.2,
       "reference": "2026-10-01",
-      "fetched_at": "2026-12-22T12:32:30.123518+00:00",
+      "fetched_at": "2026-12-23T12:08:15.081129+00:00",
       "source": "Bolsai - fundamentos de FII",
       "method": "dy_12m_average"
     },
     "ALZR11": {
       "monthly_estimate": 0.09,
-      "dy_12m_pct": 11.43,
-      "basis_price": 9.55,
+      "dy_12m_pct": 11.42,
+      "basis_price": 9.56,
       "reference": "2026-11-01",
-      "fetched_at": "2026-12-22T12:32:30.961253+00:00",
+      "fetched_at": "2026-12-23T12:08:15.321538+00:00",
       "source": "Bolsai - fundamentos de FII",
       "method": "dy_12m_average"
     },
     "BBIG11": {
       "monthly_estimate": 0.05,
-      "dy_12m_pct": 12.9,
-      "basis_price": 4.96,
+      "dy_12m_pct": 13.06,
+      "basis_price": 4.9,
       "reference": "2026-11-01",
-      "fetched_at": "2026-12-22T12:32:31.214744+00:00",
+      "fetched_at": "2026-12-23T12:08:15.578237+00:00",
       "source": "Bolsai - fundamentos de FII",
       "method": "dy_12m_average"
     },
     "BPML11": {
       "monthly_estimate": 1.0,
-      "dy_12m_pct": 15.02,
-      "basis_price": 79.64,
+      "dy_12m_pct": 14.59,
+      "basis_price": 82.0,
       "reference": "2026-10-01",
-      "fetched_at": "2026-12-22T12:32:31.454549+00:00",
+      "fetched_at": "2026-12-23T12:08:15.844521+00:00",
       "source": "Bolsai - fundamentos de FII",
       "method": "dy_12m_average"
     },
     "BRCO11": {
       "monthly_estimate": 0.92,
-      "dy_12m_pct": 10.46,
-      "basis_price": 105.95,
+      "dy_12m_pct": 10.5,
+      "basis_price": 105.5,
       "reference": "2026-10-01",
-      "fetched_at": "2026-12-22T12:32:31.703239+00:00",
+      "fetched_at": "2026-12-23T12:08:16.084002+00:00",
       "source": "Bolsai - fundamentos de FII",
       "method": "dy_12m_average"
     },
     "BRCR11": {
       "monthly_estimate": 0.44,
-      "dy_12m_pct": 13.46,
-      "basis_price": 39.6,
+      "dy_12m_pct": 13.22,
+      "basis_price": 40.32,
       "reference": "2026-10-01",
-      "fetched_at": "2026-12-22T12:32:31.949933+00:00",
+      "fetched_at": "2026-12-23T12:08:16.330730+00:00",
       "source": "Bolsai - fundamentos de FII",
       "method": "dy_12m_average"
     },
     "BTCI11": {
       "monthly_estimate": 0.1,
-      "dy_12m_pct": 16.59,
-      "basis_price": 7.54,
+      "dy_12m_pct": 16.08,
+      "basis_price": 7.78,
       "reference": "2026-11-01",
-      "fetched_at": "2026-12-22T12:32:32.189072+00:00",
+      "fetched_at": "2026-12-23T12:08:16.588906+00:00",
       "source": "Bolsai - fundamentos de FII",
       "method": "dy_12m_average"
     },
     "BTHF11": {
       "monthly_estimate": 0.11,
-      "dy_12m_pct": 16.89,
-      "basis_price": 7.75,
+      "dy_12m_pct": 16.74,
+      "basis_price": 7.82,
       "reference": "2026-11-01",
-      "fetched_at": "2026-12-22T12:32:32.423765+00:00",
+      "fetched_at": "2026-12-23T12:08:16.846285+00:00",
       "source": "Bolsai - fundamentos de FII",
       "method": "dy_12m_average"
     },
     "BTLG11": {
       "monthly_estimate": 0.87,
-      "dy_12m_pct": 10.84,
-      "basis_price": 96.6,
+      "dy_12m_pct": 10.85,
+      "basis_price": 96.5,
       "reference": "2026-10-01",
-      "fetched_at": "2026-12-22T12:32:32.655931+00:00",
+      "fetched_at": "2026-12-23T12:08:17.088594+00:00",
       "source": "Bolsai - fundamentos de FII",
       "method": "dy_12m_average"
     },
     "CPSH11": {
       "monthly_estimate": 0.12,
-      "dy_12m_pct": 16.15,
-      "basis_price": 9.1,
+      "dy_12m_pct": 16.08,
+      "basis_price": 9.14,
       "reference": "2026-10-01",
-      "fetched_at": "2026-12-22T12:32:32.896871+00:00",
+      "fetched_at": "2026-12-23T12:08:17.342758+00:00",
       "source": "Bolsai - fundamentos de FII",
       "method": "dy_12m_average"
     },
     "GTWR11": {
       "monthly_estimate": 0.9,
-      "dy_12m_pct": 14.16,
-      "basis_price": 76.27,
+      "dy_12m_pct": 14.14,
+      "basis_price": 76.39,
       "reference": "2026-11-01",
-      "fetched_at": "2026-12-22T12:32:33.152084+00:00",
+      "fetched_at": "2026-12-23T12:08:17.585376+00:00",
       "source": "Bolsai - fundamentos de FII",
       "method": "dy_12m_average"
     },
     "HFOF11": {
       "monthly_estimate": 0.06,
-      "dy_12m_pct": 12.88,
-      "basis_price": 5.56,
+      "dy_12m_pct": 12.99,
+      "basis_price": 5.51,
       "reference": "2026-10-01",
-      "fetched_at": "2026-12-22T12:32:33.403166+00:00",
+      "fetched_at": "2026-12-23T12:08:17.823877+00:00",
       "source": "Bolsai - fundamentos de FII",
       "method": "dy_12m_average"
     },
     "HGBS11": {
       "monthly_estimate": 0.17,
-      "dy_12m_pct": 11.53,
-      "basis_price": 17.43,
+      "dy_12m_pct": 11.41,
+      "basis_price": 17.62,
       "reference": "2026-10-01",
-      "fetched_at": "2026-12-22T12:32:33.651476+00:00",
+      "fetched_at": "2026-12-23T12:08:18.063840+00:00",
       "source": "Bolsai - fundamentos de FII",
       "method": "dy_12m_average"
     },
     "HGCR11": {
-      "monthly_estimate": 0.98,
-      "dy_12m_pct": 13.52,
-      "basis_price": 86.56,
+      "monthly_estimate": 0.97,
+      "dy_12m_pct": 13.6,
+      "basis_price": 86.0,
       "reference": "2026-10-01",
-      "fetched_at": "2026-12-22T12:32:33.894658+00:00",
+      "fetched_at": "2026-12-23T12:08:18.303948+00:00",
       "source": "Bolsai - fundamentos de FII",
       "method": "dy_12m_average"
     },
     "HGRE11": {
       "monthly_estimate": 0.96,
-      "dy_12m_pct": 11.14,
-      "basis_price": 103.26,
+      "dy_12m_pct": 10.93,
+      "basis_price": 105.24,
       "reference": "2026-10-01",
-      "fetched_at": "2026-12-22T12:32:34.131578+00:00",
+      "fetched_at": "2026-12-23T12:08:18.559428+00:00",
       "source": "Bolsai - fundamentos de FII",
       "method": "dy_12m_average"
     },
     "HGRU11": {
       "monthly_estimate": 0.99,
-      "dy_12m_pct": 10.31,
-      "basis_price": 115.42,
+      "dy_12m_pct": 10.28,
+      "basis_price": 115.78,
       "reference": "2026-10-01",
-      "fetched_at": "2026-12-22T12:32:34.373460+00:00",
+      "fetched_at": "2026-12-23T12:08:18.826903+00:00",
       "source": "Bolsai - fundamentos de FII",
       "method": "dy_12m_average"
     },
     "HSLG11": {
       "monthly_estimate": 0.72,
-      "dy_12m_pct": 11.36,
-      "basis_price": 76.03,
+      "dy_12m_pct": 11.15,
+      "basis_price": 77.48,
       "reference": "2026-10-01",
-      "fetched_at": "2026-12-22T12:32:34.615833+00:00",
+      "fetched_at": "2026-12-23T12:08:19.086449+00:00",
       "source": "Bolsai - fundamentos de FII",
       "method": "dy_12m_average"
     },
     "HSML11": {
       "monthly_estimate": 0.73,
-      "dy_12m_pct": 10.97,
-      "basis_price": 79.82,
+      "dy_12m_pct": 10.81,
+      "basis_price": 81.0,
       "reference": "2026-10-01",
-      "fetched_at": "2026-12-22T12:32:34.858546+00:00",
+      "fetched_at": "2026-12-23T12:08:19.324652+00:00",
       "source": "Bolsai - fundamentos de FII",
       "method": "dy_12m_average"
     },
     "HTMX11": {
       "monthly_estimate": 1.33,
-      "dy_12m_pct": 12.29,
-      "basis_price": 130.17,
+      "dy_12m_pct": 12.22,
+      "basis_price": 130.98,
       "reference": "2026-11-01",
-      "fetched_at": "2026-12-22T12:32:35.100911+00:00",
+      "fetched_at": "2026-12-23T12:08:19.579690+00:00",
       "source": "Bolsai - fundamentos de FII",
       "method": "dy_12m_average"
     },
     "IRIM11": {
       "monthly_estimate": 0.9,
-      "dy_12m_pct": 19.56,
-      "basis_price": 55.07,
+      "dy_12m_pct": 19.45,
+      "basis_price": 55.36,
       "reference": "2026-11-01",
-      "fetched_at": "2026-12-22T12:32:35.340504+00:00",
+      "fetched_at": "2026-12-23T12:08:19.821763+00:00",
       "source": "Bolsai - fundamentos de FII",
       "method": "dy_12m_average"
     },
     "JSRE11": {
       "monthly_estimate": 0.49,
-      "dy_12m_pct": 10.1,
-      "basis_price": 58.01,
+      "dy_12m_pct": 9.98,
+      "basis_price": 58.71,
       "reference": "2026-10-01",
-      "fetched_at": "2026-12-22T12:32:35.586299+00:00",
+      "fetched_at": "2026-12-23T12:08:20.063508+00:00",
       "source": "Bolsai - fundamentos de FII",
       "method": "dy_12m_average"
     },
     "KFOF11": {
       "monthly_estimate": 0.8,
-      "dy_12m_pct": 13.15,
-      "basis_price": 73.01,
+      "dy_12m_pct": 12.94,
+      "basis_price": 74.18,
       "reference": "2026-10-01",
-      "fetched_at": "2026-12-22T12:32:35.829816+00:00",
+      "fetched_at": "2026-12-23T12:08:20.307567+00:00",
       "source": "Bolsai - fundamentos de FII",
       "method": "dy_12m_average"
     },
     "KNCR11": {
       "monthly_estimate": 1.13,
-      "dy_12m_pct": 13.27,
-      "basis_price": 102.3,
+      "dy_12m_pct": 13.18,
+      "basis_price": 103.0,
       "reference": "2026-10-01",
-      "fetched_at": "2026-12-22T12:32:36.079679+00:00",
+      "fetched_at": "2026-12-23T12:08:20.554339+00:00",
       "source": "Bolsai - fundamentos de FII",
       "method": "dy_12m_average"
     },
     "KNHF11": {
       "monthly_estimate": 1.0,
-      "dy_12m_pct": 13.91,
-      "basis_price": 86.25,
+      "dy_12m_pct": 13.81,
+      "basis_price": 86.9,
       "reference": "2026-10-01",
-      "fetched_at": "2026-12-22T12:32:36.309274+00:00",
+      "fetched_at": "2026-12-23T12:08:20.796561+00:00",
       "source": "Bolsai - fundamentos de FII",
       "method": "dy_12m_average"
     },
     "KNHY11": {
       "monthly_estimate": 1.03,
-      "dy_12m_pct": 13.22,
-      "basis_price": 93.2,
+      "dy_12m_pct": 13.3,
+      "basis_price": 92.66,
       "reference": "2026-10-01",
-      "fetched_at": "2026-12-22T12:32:36.559891+00:00",
+      "fetched_at": "2026-12-23T12:08:21.066183+00:00",
       "source": "Bolsai - fundamentos de FII",
       "method": "dy_12m_average"
     },
     "KNIP11": {
       "monthly_estimate": 0.87,
-      "dy_12m_pct": 11.8,
-      "basis_price": 88.8,
+      "dy_12m_pct": 11.9,
+      "basis_price": 88.1,
       "reference": "2026-10-01",
-      "fetched_at": "2026-12-22T12:32:36.801046+00:00",
+      "fetched_at": "2026-12-23T12:08:21.314199+00:00",
       "source": "Bolsai - fundamentos de FII",
       "method": "dy_12m_average"
     },
     "KNSC11": {
       "monthly_estimate": 0.09,
-      "dy_12m_pct": 13.57,
-      "basis_price": 8.18,
+      "dy_12m_pct": 13.44,
+      "basis_price": 8.26,
       "reference": "2026-10-01",
-      "fetched_at": "2026-12-22T12:32:37.044044+00:00",
+      "fetched_at": "2026-12-23T12:08:21.551920+00:00",
       "source": "Bolsai - fundamentos de FII",
       "method": "dy_12m_average"
     },
     "KNUQ11": {
       "monthly_estimate": 1.18,
-      "dy_12m_pct": 15.03,
-      "basis_price": 94.39,
+      "dy_12m_pct": 14.81,
+      "basis_price": 95.8,
       "reference": "2026-10-01",
-      "fetched_at": "2026-12-22T12:32:37.286222+00:00",
+      "fetched_at": "2026-12-23T12:08:21.781055+00:00",
       "source": "Bolsai - fundamentos de FII",
       "method": "dy_12m_average"
     },
@@ -284,526 +284,526 @@
       "dy_12m_pct": 9.17,
       "basis_price": 102.5,
       "reference": "2026-11-01",
-      "fetched_at": "2026-12-22T12:32:37.527624+00:00",
+      "fetched_at": "2026-12-23T12:08:22.032233+00:00",
       "source": "Bolsai - fundamentos de FII",
       "method": "dy_12m_average"
     },
     "MCCI11": {
       "monthly_estimate": 1.08,
-      "dy_12m_pct": 14.64,
-      "basis_price": 88.78,
+      "dy_12m_pct": 14.79,
+      "basis_price": 87.92,
       "reference": "2026-11-01",
-      "fetched_at": "2026-12-22T12:32:37.772956+00:00",
+      "fetched_at": "2026-12-23T12:08:22.291426+00:00",
       "source": "Bolsai - fundamentos de FII",
       "method": "dy_12m_average"
     },
     "PVBI11": {
       "monthly_estimate": 0.4,
-      "dy_12m_pct": 7.98,
-      "basis_price": 60.5,
+      "dy_12m_pct": 7.88,
+      "basis_price": 61.31,
       "reference": "2026-11-01",
-      "fetched_at": "2026-12-22T12:32:38.022805+00:00",
+      "fetched_at": "2026-12-23T12:08:22.538270+00:00",
       "source": "Bolsai - fundamentos de FII",
       "method": "dy_12m_average"
     },
     "RBRY11": {
       "monthly_estimate": 1.15,
-      "dy_12m_pct": 19.05,
-      "basis_price": 72.45,
+      "dy_12m_pct": 19.2,
+      "basis_price": 71.89,
       "reference": "2026-11-01",
-      "fetched_at": "2026-12-22T12:32:38.253525+00:00",
+      "fetched_at": "2026-12-23T12:08:22.767214+00:00",
       "source": "Bolsai - fundamentos de FII",
       "method": "dy_12m_average"
     },
     "RBVA11": {
       "monthly_estimate": 0.09,
-      "dy_12m_pct": 14.38,
-      "basis_price": 7.51,
+      "dy_12m_pct": 14.06,
+      "basis_price": 7.68,
       "reference": "2026-10-01",
-      "fetched_at": "2026-12-22T12:32:38.501296+00:00",
+      "fetched_at": "2026-12-23T12:08:23.013062+00:00",
       "source": "Bolsai - fundamentos de FII",
       "method": "dy_12m_average"
     },
     "RCRB11": {
       "monthly_estimate": 1.16,
-      "dy_12m_pct": 10.66,
-      "basis_price": 130.16,
+      "dy_12m_pct": 10.53,
+      "basis_price": 131.78,
       "reference": "2026-10-01",
-      "fetched_at": "2026-12-22T12:32:38.736038+00:00",
+      "fetched_at": "2026-12-23T12:08:23.280762+00:00",
       "source": "Bolsai - fundamentos de FII",
       "method": "dy_12m_average"
     },
     "RECR11": {
       "monthly_estimate": 0.97,
-      "dy_12m_pct": 22.03,
-      "basis_price": 52.75,
+      "dy_12m_pct": 22.31,
+      "basis_price": 52.1,
       "reference": "2026-10-01",
-      "fetched_at": "2026-12-22T12:32:38.984461+00:00",
+      "fetched_at": "2026-12-23T12:08:23.526959+00:00",
       "source": "Bolsai - fundamentos de FII",
       "method": "dy_12m_average"
     },
     "RZTR11": {
       "monthly_estimate": 0.93,
-      "dy_12m_pct": 17.08,
-      "basis_price": 65.57,
+      "dy_12m_pct": 16.84,
+      "basis_price": 66.5,
       "reference": "2026-10-01",
-      "fetched_at": "2026-12-22T12:32:39.223437+00:00",
+      "fetched_at": "2026-12-23T12:08:23.767505+00:00",
       "source": "Bolsai - fundamentos de FII",
       "method": "dy_12m_average"
     },
     "TRXF11": {
       "monthly_estimate": 0.98,
-      "dy_12m_pct": 24.79,
-      "basis_price": 47.6,
+      "dy_12m_pct": 25.11,
+      "basis_price": 46.99,
       "reference": "2026-09-01",
-      "fetched_at": "2026-12-22T12:32:39.473599+00:00",
+      "fetched_at": "2026-12-23T12:08:24.009206+00:00",
       "source": "Bolsai - fundamentos de FII",
       "method": "dy_12m_average"
     },
     "VGHF11": {
       "monthly_estimate": 0.06,
-      "dy_12m_pct": 20.18,
-      "basis_price": 3.84,
+      "dy_12m_pct": 20.29,
+      "basis_price": 3.82,
       "reference": "2026-10-01",
-      "fetched_at": "2026-12-22T12:32:39.717634+00:00",
+      "fetched_at": "2026-12-23T12:08:24.249297+00:00",
       "source": "Bolsai - fundamentos de FII",
       "method": "dy_12m_average"
     },
     "VGIP11": {
       "monthly_estimate": 0.93,
-      "dy_12m_pct": 17.94,
-      "basis_price": 62.36,
+      "dy_12m_pct": 17.73,
+      "basis_price": 63.1,
       "reference": "2026-11-01",
-      "fetched_at": "2026-12-22T12:32:39.964401+00:00",
+      "fetched_at": "2026-12-23T12:08:24.507700+00:00",
       "source": "Bolsai - fundamentos de FII",
       "method": "dy_12m_average"
     },
     "VGIR11": {
       "monthly_estimate": 0.13,
-      "dy_12m_pct": 20.58,
-      "basis_price": 7.77,
+      "dy_12m_pct": 20.61,
+      "basis_price": 7.76,
       "reference": "2026-11-01",
-      "fetched_at": "2026-12-22T12:32:40.226694+00:00",
+      "fetched_at": "2026-12-23T12:08:24.749463+00:00",
       "source": "Bolsai - fundamentos de FII",
       "method": "dy_12m_average"
     },
     "VILG11": {
       "monthly_estimate": 0.81,
-      "dy_12m_pct": 10.72,
-      "basis_price": 90.89,
+      "dy_12m_pct": 10.64,
+      "basis_price": 91.5,
       "reference": "2026-10-01",
-      "fetched_at": "2026-12-22T12:32:40.475185+00:00",
+      "fetched_at": "2026-12-23T12:08:25.010523+00:00",
       "source": "Bolsai - fundamentos de FII",
       "method": "dy_12m_average"
     },
     "VISC11": {
       "monthly_estimate": 0.84,
-      "dy_12m_pct": 9.9,
-      "basis_price": 101.48,
+      "dy_12m_pct": 9.81,
+      "basis_price": 102.49,
       "reference": "2026-10-01",
-      "fetched_at": "2026-12-22T12:32:40.720753+00:00",
+      "fetched_at": "2026-12-23T12:08:25.241208+00:00",
       "source": "Bolsai - fundamentos de FII",
       "method": "dy_12m_average"
     },
     "VRTA11": {
       "monthly_estimate": 0.85,
-      "dy_12m_pct": 16.3,
-      "basis_price": 62.59,
+      "dy_12m_pct": 16.12,
+      "basis_price": 63.29,
       "reference": "2026-10-01",
-      "fetched_at": "2026-12-22T12:32:40.959032+00:00",
+      "fetched_at": "2026-12-23T12:08:25.473890+00:00",
       "source": "Bolsai - fundamentos de FII",
       "method": "dy_12m_average"
     },
     "XPCI11": {
       "monthly_estimate": 0.88,
-      "dy_12m_pct": 14.39,
-      "basis_price": 73.39,
+      "dy_12m_pct": 14.49,
+      "basis_price": 72.89,
       "reference": "2026-10-01",
-      "fetched_at": "2026-12-22T12:32:41.208082+00:00",
+      "fetched_at": "2026-12-23T12:08:25.738385+00:00",
       "source": "Bolsai - fundamentos de FII",
       "method": "dy_12m_average"
     },
     "XPLG11": {
       "monthly_estimate": 0.82,
-      "dy_12m_pct": 11.88,
-      "basis_price": 82.8,
+      "dy_12m_pct": 11.8,
+      "basis_price": 83.4,
       "reference": "2026-10-01",
-      "fetched_at": "2026-12-22T12:32:41.456322+00:00",
+      "fetched_at": "2026-12-23T12:08:25.980192+00:00",
       "source": "Bolsai - fundamentos de FII",
       "method": "dy_12m_average"
     },
     "XPML11": {
       "monthly_estimate": 0.98,
-      "dy_12m_pct": 13.35,
-      "basis_price": 87.82,
+      "dy_12m_pct": 13.37,
+      "basis_price": 87.67,
       "reference": "2026-10-01",
-      "fetched_at": "2026-12-22T12:32:41.699609+00:00",
+      "fetched_at": "2026-12-23T12:08:26.247389+00:00",
       "source": "Bolsai - fundamentos de FII",
       "method": "dy_12m_average"
     },
     "XPSF11": {
       "monthly_estimate": 0.07,
-      "dy_12m_pct": 14.63,
-      "basis_price": 5.74,
+      "dy_12m_pct": 14.29,
+      "basis_price": 5.88,
       "reference": "2026-10-01",
-      "fetched_at": "2026-12-22T12:32:41.943521+00:00",
+      "fetched_at": "2026-12-23T12:08:26.491392+00:00",
       "source": "Bolsai - fundamentos de FII",
       "method": "dy_12m_average"
     }
   },
-  "last_attempt": "2026-12-22T12:32:41.943576+00:00",
+  "last_attempt": "2026-12-23T12:08:26.491448+00:00",
   "errors": [],
   "patrimonial": {
     "GARE11": {
       "book_value": 9.002498,
       "net_assets": 2603400205.38,
       "reference": "2026-10-01",
-      "fetched_at": "2026-12-22T12:32:29.384512+00:00",
+      "fetched_at": "2026-12-23T12:08:13.661622+00:00",
       "source": "Bolsai - dados de fundamentos (CVM)"
     },
     "MXRF11": {
       "book_value": 9.163862,
       "net_assets": 5197799914.65,
       "reference": "2026-10-01",
-      "fetched_at": "2026-12-22T12:32:29.635108+00:00",
+      "fetched_at": "2026-12-23T12:08:13.899398+00:00",
       "source": "Bolsai - dados de fundamentos (CVM)"
     },
     "HGLG11": {
       "book_value": 165.024746,
       "net_assets": 7656899371.48,
       "reference": "2026-10-01",
-      "fetched_at": "2026-12-22T12:32:29.882250+00:00",
+      "fetched_at": "2026-12-23T12:08:14.821767+00:00",
       "source": "Bolsai - dados de fundamentos (CVM)"
     },
     "KNRI11": {
       "book_value": 163.17796,
       "net_assets": 4602278866.5,
       "reference": "2026-10-01",
-      "fetched_at": "2026-12-22T12:32:30.123536+00:00",
+      "fetched_at": "2026-12-23T12:08:15.081149+00:00",
       "source": "Bolsai - dados de fundamentos (CVM)"
     },
     "ALZR11": {
       "book_value": 10.540281,
       "net_assets": 1730814141.48,
       "reference": "2026-11-01",
-      "fetched_at": "2026-12-22T12:32:30.961273+00:00",
+      "fetched_at": "2026-12-23T12:08:15.321557+00:00",
       "source": "Bolsai - dados de fundamentos (CVM)"
     },
     "BBIG11": {
       "book_value": 9.699139,
       "net_assets": 961388294.93,
       "reference": "2026-11-01",
-      "fetched_at": "2026-12-22T12:32:31.214762+00:00",
+      "fetched_at": "2026-12-23T12:08:15.578265+00:00",
       "source": "Bolsai - dados de fundamentos (CVM)"
     },
     "BPML11": {
       "book_value": 118.778316,
       "net_assets": 883917938.19,
       "reference": "2026-10-01",
-      "fetched_at": "2026-12-22T12:32:31.454566+00:00",
+      "fetched_at": "2026-12-23T12:08:15.844540+00:00",
       "source": "Bolsai - dados de fundamentos (CVM)"
     },
     "BRCO11": {
       "book_value": 114.561905,
       "net_assets": 2064554810.56,
       "reference": "2026-10-01",
-      "fetched_at": "2026-12-22T12:32:31.703258+00:00",
+      "fetched_at": "2026-12-23T12:08:16.084047+00:00",
       "source": "Bolsai - dados de fundamentos (CVM)"
     },
     "BRCR11": {
       "book_value": 79.001766,
       "net_assets": 2104464996.44,
       "reference": "2026-10-01",
-      "fetched_at": "2026-12-22T12:32:31.949950+00:00",
+      "fetched_at": "2026-12-23T12:08:16.330748+00:00",
       "source": "Bolsai - dados de fundamentos (CVM)"
     },
     "BTCI11": {
       "book_value": 10.007598,
       "net_assets": 995967889.54,
       "reference": "2026-11-01",
-      "fetched_at": "2026-12-22T12:32:32.189091+00:00",
+      "fetched_at": "2026-12-23T12:08:16.588923+00:00",
       "source": "Bolsai - dados de fundamentos (CVM)"
     },
     "BTHF11": {
       "book_value": 9.359479,
       "net_assets": 1926620135.01,
       "reference": "2026-11-01",
-      "fetched_at": "2026-12-22T12:32:32.423783+00:00",
+      "fetched_at": "2026-12-23T12:08:16.846304+00:00",
       "source": "Bolsai - dados de fundamentos (CVM)"
     },
     "BTLG11": {
       "book_value": 106.142381,
       "net_assets": 7530928775.36,
       "reference": "2026-10-01",
-      "fetched_at": "2026-12-22T12:32:32.655949+00:00",
+      "fetched_at": "2026-12-23T12:08:17.088617+00:00",
       "source": "Bolsai - dados de fundamentos (CVM)"
     },
     "CPSH11": {
       "book_value": 11.452108,
       "net_assets": 1410485632.82,
       "reference": "2026-10-01",
-      "fetched_at": "2026-12-22T12:32:32.896890+00:00",
+      "fetched_at": "2026-12-23T12:08:17.342776+00:00",
       "source": "Bolsai - dados de fundamentos (CVM)"
     },
     "GTWR11": {
       "book_value": 101.40174,
       "net_assets": 1216820876.26,
       "reference": "2026-11-01",
-      "fetched_at": "2026-12-22T12:32:33.152102+00:00",
+      "fetched_at": "2026-12-23T12:08:17.585392+00:00",
       "source": "Bolsai - dados de fundamentos (CVM)"
     },
     "HFOF11": {
       "book_value": 7.309437,
       "net_assets": 1588340594.48,
       "reference": "2026-10-01",
-      "fetched_at": "2026-12-22T12:32:33.403183+00:00",
+      "fetched_at": "2026-12-23T12:08:17.823896+00:00",
       "source": "Bolsai - dados de fundamentos (CVM)"
     },
     "HGBS11": {
       "book_value": 20.714292,
       "net_assets": 3209184659.23,
       "reference": "2026-10-01",
-      "fetched_at": "2026-12-22T12:32:33.651493+00:00",
+      "fetched_at": "2026-12-23T12:08:18.063858+00:00",
       "source": "Bolsai - dados de fundamentos (CVM)"
     },
     "HGCR11": {
       "book_value": 97.645395,
       "net_assets": 1505507047.73,
       "reference": "2026-10-01",
-      "fetched_at": "2026-12-22T12:32:33.894676+00:00",
+      "fetched_at": "2026-12-23T12:08:18.303966+00:00",
       "source": "Bolsai - dados de fundamentos (CVM)"
     },
     "HGRE11": {
       "book_value": 150.696307,
       "net_assets": 1780893844.72,
       "reference": "2026-10-01",
-      "fetched_at": "2026-12-22T12:32:34.131595+00:00",
+      "fetched_at": "2026-12-23T12:08:18.559447+00:00",
       "source": "Bolsai - dados de fundamentos (CVM)"
     },
     "HGRU11": {
       "book_value": 129.983551,
       "net_assets": 3228038012.35,
       "reference": "2026-10-01",
-      "fetched_at": "2026-12-22T12:32:34.373478+00:00",
+      "fetched_at": "2026-12-23T12:08:18.826920+00:00",
       "source": "Bolsai - dados de fundamentos (CVM)"
     },
     "HSLG11": {
       "book_value": 110.158915,
       "net_assets": 1394619244.99,
       "reference": "2026-10-01",
-      "fetched_at": "2026-12-22T12:32:34.615851+00:00",
+      "fetched_at": "2026-12-23T12:08:19.086466+00:00",
       "source": "Bolsai - dados de fundamentos (CVM)"
     },
     "HSML11": {
       "book_value": 99.392611,
       "net_assets": 2120042017.33,
       "reference": "2026-10-01",
-      "fetched_at": "2026-12-22T12:32:34.858562+00:00",
+      "fetched_at": "2026-12-23T12:08:19.324669+00:00",
       "source": "Bolsai - dados de fundamentos (CVM)"
     },
     "HTMX11": {
       "book_value": 144.085406,
       "net_assets": 416132196.74,
       "reference": "2026-11-01",
-      "fetched_at": "2026-12-22T12:32:35.100926+00:00",
+      "fetched_at": "2026-12-23T12:08:19.579708+00:00",
       "source": "Bolsai - dados de fundamentos (CVM)"
     },
     "IRIM11": {
       "book_value": 82.506943,
       "net_assets": 2906385198.13,
       "reference": "2026-11-01",
-      "fetched_at": "2026-12-22T12:32:35.340521+00:00",
+      "fetched_at": "2026-12-23T12:08:19.821782+00:00",
       "source": "Bolsai - dados de fundamentos (CVM)"
     },
     "JSRE11": {
       "book_value": 101.742044,
       "net_assets": 2112910396.35,
       "reference": "2026-10-01",
-      "fetched_at": "2026-12-22T12:32:35.586317+00:00",
+      "fetched_at": "2026-12-23T12:08:20.063526+00:00",
       "source": "Bolsai - dados de fundamentos (CVM)"
     },
     "KFOF11": {
       "book_value": 83.318634,
       "net_assets": 584443973.11,
       "reference": "2026-10-01",
-      "fetched_at": "2026-12-22T12:32:35.829833+00:00",
+      "fetched_at": "2026-12-23T12:08:20.307585+00:00",
       "source": "Bolsai - dados de fundamentos (CVM)"
     },
     "KNCR11": {
       "book_value": 102.18526,
       "net_assets": 12593203888.12,
       "reference": "2026-10-01",
-      "fetched_at": "2026-12-22T12:32:36.079697+00:00",
+      "fetched_at": "2026-12-23T12:08:20.554353+00:00",
       "source": "Bolsai - dados de fundamentos (CVM)"
     },
     "KNHF11": {
       "book_value": 97.949464,
       "net_assets": 1926003336.01,
       "reference": "2026-10-01",
-      "fetched_at": "2026-12-22T12:32:36.309293+00:00",
+      "fetched_at": "2026-12-23T12:08:20.796579+00:00",
       "source": "Bolsai - dados de fundamentos (CVM)"
     },
     "KNHY11": {
       "book_value": 99.067308,
       "net_assets": 3088233401.87,
       "reference": "2026-10-01",
-      "fetched_at": "2026-12-22T12:32:36.559907+00:00",
+      "fetched_at": "2026-12-23T12:08:21.066196+00:00",
       "source": "Bolsai - dados de fundamentos (CVM)"
     },
     "KNIP11": {
       "book_value": 93.878465,
       "net_assets": 7517617178.54,
       "reference": "2026-10-01",
-      "fetched_at": "2026-12-22T12:32:36.801064+00:00",
+      "fetched_at": "2026-12-23T12:08:21.314213+00:00",
       "source": "Bolsai - dados de fundamentos (CVM)"
     },
     "KNSC11": {
       "book_value": 8.75122,
       "net_assets": 2130543397.13,
       "reference": "2026-10-01",
-      "fetched_at": "2026-12-22T12:32:37.044059+00:00",
+      "fetched_at": "2026-12-23T12:08:21.551933+00:00",
       "source": "Bolsai - dados de fundamentos (CVM)"
     },
     "KNUQ11": {
       "book_value": 100.313612,
       "net_assets": 2558528765.0,
       "reference": "2026-10-01",
-      "fetched_at": "2026-12-22T12:32:37.286241+00:00",
+      "fetched_at": "2026-12-23T12:08:21.781068+00:00",
       "source": "Bolsai - dados de fundamentos (CVM)"
     },
     "LVBI11": {
       "book_value": 122.102012,
       "net_assets": 1968109213.98,
       "reference": "2026-11-01",
-      "fetched_at": "2026-12-22T12:32:37.527642+00:00",
+      "fetched_at": "2026-12-23T12:08:22.032245+00:00",
       "source": "Bolsai - dados de fundamentos (CVM)"
     },
     "MCCI11": {
       "book_value": 94.754061,
       "net_assets": 1607031149.03,
       "reference": "2026-11-01",
-      "fetched_at": "2026-12-22T12:32:37.772974+00:00",
+      "fetched_at": "2026-12-23T12:08:22.291440+00:00",
       "source": "Bolsai - dados de fundamentos (CVM)"
     },
     "PVBI11": {
       "book_value": 104.942923,
       "net_assets": 2847108524.64,
       "reference": "2026-11-01",
-      "fetched_at": "2026-12-22T12:32:38.022824+00:00",
+      "fetched_at": "2026-12-23T12:08:22.538283+00:00",
       "source": "Bolsai - dados de fundamentos (CVM)"
     },
     "RBRY11": {
       "book_value": 99.433193,
       "net_assets": 1269713346.35,
       "reference": "2026-11-01",
-      "fetched_at": "2026-12-22T12:32:38.253544+00:00",
+      "fetched_at": "2026-12-23T12:08:22.767226+00:00",
       "source": "Bolsai - dados de fundamentos (CVM)"
     },
     "RBVA11": {
       "book_value": 10.618325,
       "net_assets": 1754870910.84,
       "reference": "2026-10-01",
-      "fetched_at": "2026-12-22T12:32:38.501315+00:00",
+      "fetched_at": "2026-12-23T12:08:23.013075+00:00",
       "source": "Bolsai - dados de fundamentos (CVM)"
     },
     "RCRB11": {
       "book_value": 190.21538,
       "net_assets": 702026952.97,
       "reference": "2026-10-01",
-      "fetched_at": "2026-12-22T12:32:38.736055+00:00",
+      "fetched_at": "2026-12-23T12:08:23.280778+00:00",
       "source": "Bolsai - dados de fundamentos (CVM)"
     },
     "RECR11": {
       "book_value": 87.886474,
       "net_assets": 2323863394.92,
       "reference": "2026-10-01",
-      "fetched_at": "2026-12-22T12:32:38.984477+00:00",
+      "fetched_at": "2026-12-23T12:08:23.526974+00:00",
       "source": "Bolsai - dados de fundamentos (CVM)"
     },
     "RZTR11": {
       "book_value": 100.301884,
       "net_assets": 1890863033.13,
       "reference": "2026-10-01",
-      "fetched_at": "2026-12-22T12:32:39.223451+00:00",
+      "fetched_at": "2026-12-23T12:08:23.767523+00:00",
       "source": "Bolsai - dados de fundamentos (CVM)"
     },
     "TRXF11": {
       "book_value": 96.001802,
       "net_assets": 5993459781.25,
       "reference": "2026-09-01",
-      "fetched_at": "2026-12-22T12:32:39.473616+00:00",
+      "fetched_at": "2026-12-23T12:08:24.009224+00:00",
       "source": "Bolsai - dados de fundamentos (CVM)"
     },
     "VGHF11": {
       "book_value": 7.893681,
       "net_assets": 1300260375.76,
       "reference": "2026-10-01",
-      "fetched_at": "2026-12-22T12:32:39.717652+00:00",
+      "fetched_at": "2026-12-23T12:08:24.249313+00:00",
       "source": "Bolsai - dados de fundamentos (CVM)"
     },
     "VGIP11": {
       "book_value": 92.534135,
       "net_assets": 1090722709.53,
       "reference": "2026-11-01",
-      "fetched_at": "2026-12-22T12:32:39.964418+00:00",
+      "fetched_at": "2026-12-23T12:08:24.507715+00:00",
       "source": "Bolsai - dados de fundamentos (CVM)"
     },
     "VGIR11": {
       "book_value": 9.75182,
       "net_assets": 1424753448.94,
       "reference": "2026-11-01",
-      "fetched_at": "2026-12-22T12:32:40.226712+00:00",
+      "fetched_at": "2026-12-23T12:08:24.749478+00:00",
       "source": "Bolsai - dados de fundamentos (CVM)"
     },
     "VILG11": {
       "book_value": 108.800582,
       "net_assets": 1631725409.94,
       "reference": "2026-10-01",
-      "fetched_at": "2026-12-22T12:32:40.475236+00:00",
+      "fetched_at": "2026-12-23T12:08:25.010538+00:00",
       "source": "Bolsai - dados de fundamentos (CVM)"
     },
     "VISC11": {
       "book_value": 116.844441,
       "net_assets": 3368466335.75,
       "reference": "2026-10-01",
-      "fetched_at": "2026-12-22T12:32:40.720771+00:00",
+      "fetched_at": "2026-12-23T12:08:25.241226+00:00",
       "source": "Bolsai - dados de fundamentos (CVM)"
     },
     "VRTA11": {
       "book_value": 83.157287,
       "net_assets": 1296623671.59,
       "reference": "2026-10-01",
-      "fetched_at": "2026-12-22T12:32:40.959048+00:00",
+      "fetched_at": "2026-12-23T12:08:25.473907+00:00",
       "source": "Bolsai - dados de fundamentos (CVM)"
     },
     "XPCI11": {
       "book_value": 87.711735,
       "net_assets": 763228226.55,
       "reference": "2026-10-01",
-      "fetched_at": "2026-12-22T12:32:41.208096+00:00",
+      "fetched_at": "2026-12-23T12:08:25.738401+00:00",
       "source": "Bolsai - dados de fundamentos (CVM)"
     },
     "XPLG11": {
       "book_value": 104.284956,
       "net_assets": 5359214114.78,
       "reference": "2026-10-01",
-      "fetched_at": "2026-12-22T12:32:41.456339+00:00",
+      "fetched_at": "2026-12-23T12:08:25.980209+00:00",
       "source": "Bolsai - dados de fundamentos (CVM)"
     },
     "XPML11": {
       "book_value": 104.56301,
       "net_assets": 7095985899.73,
       "reference": "2026-10-01",
-      "fetched_at": "2026-12-22T12:32:41.699626+00:00",
+      "fetched_at": "2026-12-23T12:08:26.247407+00:00",
       "source": "Bolsai - dados de fundamentos (CVM)"
     },
     "XPSF11": {
       "book_value": 7.229823,
       "net_assets": 313066787.74,
       "reference": "2026-10-01",
-      "fetched_at": "2026-12-22T12:32:41.943539+00:00",
+      "fetched_at": "2026-12-23T12:08:26.491410+00:00",
       "source": "Bolsai - dados de fundamentos (CVM)"
     }
   },
-  "last_success": "2026-12-22T12:32:41.943579+00:00"
+  "last_success": "2026-12-23T12:08:26.491449+00:00"
 }
