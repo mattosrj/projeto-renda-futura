@@ -14,7 +14,7 @@
       "unit": "% a.a.",
       "source": "Banco Central do Brasil (SGS)",
       "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4389/dados/ultimos/10?formato=json",
-      "fetched_at": "2026-12-25T03:10:52.203618+00:00"
+      "fetched_at": "2026-12-26T03:04:46.881161+00:00"
     },
     "tr": {
       "value": 0.1686,
@@ -22,7 +22,7 @@
       "unit": "% a.m.",
       "source": "Banco Central do Brasil (SGS)",
       "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.226/dados/ultimos/10?formato=json",
-      "fetched_at": "2026-12-25T03:10:52.866914+00:00"
+      "fetched_at": "2026-12-26T03:04:47.775056+00:00"
     }
   },
   "cvm": {
@@ -33,7 +33,7 @@
       "version": 1,
       "source": "CVM - Informe Mensal Estruturado",
       "url": "https://dados.cvm.gov.br/dados/FII/DOC/INF_MENSAL/DADOS/inf_mensal_fii_2026.zip",
-      "fetched_at": "2026-12-25T03:10:53.140881+00:00"
+      "fetched_at": "2026-12-26T03:04:48.011462+00:00"
     },
     "KNRI11": {
       "book_value": 163.665554530525,
@@ -42,7 +42,7 @@
       "version": 1,
       "source": "CVM - Informe Mensal Estruturado",
       "url": "https://dados.cvm.gov.br/dados/FII/DOC/INF_MENSAL/DADOS/inf_mensal_fii_2026.zip",
-      "fetched_at": "2026-12-25T03:10:53.141263+00:00"
+      "fetched_at": "2026-12-26T03:04:48.011865+00:00"
     },
     "GARE11": {
       "book_value": 9.82798965,
@@ -51,7 +51,7 @@
       "version": 1,
       "source": "CVM - Informe Mensal Estruturado",
       "url": "https://dados.cvm.gov.br/dados/FII/DOC/INF_MENSAL/DADOS/inf_mensal_fii_2026.zip",
-      "fetched_at": "2026-12-25T03:10:53.162050+00:00"
+      "fetched_at": "2026-12-26T03:04:48.033579+00:00"
     },
     "MXRF11": {
       "book_value": 9.294155,
@@ -60,10 +60,10 @@
       "version": 1,
       "source": "CVM - Informe Mensal Estruturado",
       "url": "https://dados.cvm.gov.br/dados/FII/DOC/INF_MENSAL/DADOS/inf_mensal_fii_2026.zip",
-      "fetched_at": "2026-12-25T03:10:53.205052+00:00"
+      "fetched_at": "2026-12-26T03:04:48.078677+00:00"
     }
   },
-  "last_attempt": "2026-12-25T03:10:53.205583+00:00",
+  "last_attempt": "2026-12-26T03:04:48.079617+00:00",
   "errors": [
     "BCB selic: max() iterable argument is empty"
   ]
