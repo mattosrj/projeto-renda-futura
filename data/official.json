@@ -10,19 +10,19 @@
     },
     "cdi": {
       "value": 13.65,
-      "reference": "2026-12-29",
+      "reference": "2026-12-30",
       "unit": "% a.a.",
       "source": "Banco Central do Brasil (SGS)",
       "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4389/dados/ultimos/10?formato=json",
-      "fetched_at": "2026-12-31T03:43:46.235714+00:00"
+      "fetched_at": "2027-01-01T03:49:44.968166+00:00"
     },
     "tr": {
-      "value": 0.1707,
-      "reference": "2026-12-29",
+      "value": 0.1705,
+      "reference": "2026-12-30",
       "unit": "% a.m.",
       "source": "Banco Central do Brasil (SGS)",
       "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.226/dados/ultimos/10?formato=json",
-      "fetched_at": "2026-12-31T03:43:46.897059+00:00"
+      "fetched_at": "2027-01-01T03:49:45.476152+00:00"
     }
   },
   "cvm": {
@@ -63,8 +63,9 @@
       "fetched_at": "2026-12-31T03:43:47.240652+00:00"
     }
   },
-  "last_attempt": "2026-12-31T03:43:47.241091+00:00",
+  "last_attempt": "2027-01-01T03:49:45.647460+00:00",
   "errors": [
-    "BCB selic: max() iterable argument is empty"
+    "BCB selic: max() iterable argument is empty",
+    "CVM: HTTP Error 404: Not Found"
   ]
 }
